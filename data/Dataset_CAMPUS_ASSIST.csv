@@ -1,0 +1,639 @@
+﻿chapitre;passage_id;page_pdf;section;texte_extrait;question_id;question;type;difficulte;repondabilite;reponse_id;reponse_reference;status
+1;CH1-P001;5;1.1.1;"Le langage naturel désigne l’ensemble des langues utilisées spontanément par les êtres humains
+pour communiquer, exprimer leurs pensées, transmettre des informations, poser des questions ou
+formuler des instructions. Exemples : le français (« Je souhaite apprendre l’intelligence artificielle
+»), l’anglais (« I want to learn artificial intelligence »), le mooré, le dioula et le fulfuldé, parlés
+au Burkina Faso.
+Le langage naturel est écrit (livres, SMS, courriels, documents) ou oral (conversations, com-
+mandes vocales, discours). Contrairement aux langages de programmation (Python, Java, C),
+dont la grammaire est fixée à l’avance et non ambiguë, il est flexible, évolue avec ses locuteurs,
+dépend du contexte et peut être ambigu.
+Exemple
+« J’ai vu un homme avec des jumelles. »
+Deux lectures sont possibles :
+(1) j’ai utilisé des jumelles pour observer l’homme ;
+(2) l’homme observé possédait des jumelles.
+Le contexte permet souvent de lever l’ambiguïté. Un compilateur, lui, refuserait une
+instruction ayant deux interprétations possibles.";CH1-Q001;Qu’est-ce que le langage naturel?;Définition;Facile;repondable;CH1-R001;Le langage naturel désigne l’ensemble des langues utilisées spontanément par les êtres humains pour communiquer, exprimer leurs pensées, transmettre des informations, poser des questions ou formuler des instructions (ex. : français, anglais, mooré, dioula, fulfuldé).;valide
+1;CH1-P001;5;1.1.1;"Le langage naturel désigne l’ensemble des langues utilisées spontanément par les êtres humains
+pour communiquer, exprimer leurs pensées, transmettre des informations, poser des questions ou
+formuler des instructions. Exemples : le français (« Je souhaite apprendre l’intelligence artificielle
+»), l’anglais (« I want to learn artificial intelligence »), le mooré, le dioula et le fulfuldé, parlés
+au Burkina Faso.
+Le langage naturel est écrit (livres, SMS, courriels, documents) ou oral (conversations, com-
+mandes vocales, discours). Contrairement aux langages de programmation (Python, Java, C),
+dont la grammaire est fixée à l’avance et non ambiguë, il est flexible, évolue avec ses locuteurs,
+dépend du contexte et peut être ambigu.
+Exemple
+« J’ai vu un homme avec des jumelles. »
+Deux lectures sont possibles :
+(1) j’ai utilisé des jumelles pour observer l’homme ;
+(2) l’homme observé possédait des jumelles.
+Le contexte permet souvent de lever l’ambiguïté. Un compilateur, lui, refuserait une
+instruction ayant deux interprétations possibles.";CH1-Q002;Quelles sont formes du langage naturel ?;Exemple;Facile;Répondable;CH1-R002;Le langage naturel peut être écrit (livres, SMS, courriels, documents) ou oral (conversations, commandes vocales, discours).;valide
+1;CH1-P001;5;1.1.1;"Le langage naturel désigne l’ensemble des langues utilisées spontanément par les êtres humains
+pour communiquer, exprimer leurs pensées, transmettre des informations, poser des questions ou
+formuler des instructions. Exemples : le français (« Je souhaite apprendre l’intelligence artificielle
+»), l’anglais (« I want to learn artificial intelligence »), le mooré, le dioula et le fulfuldé, parlés
+au Burkina Faso.
+Le langage naturel est écrit (livres, SMS, courriels, documents) ou oral (conversations, com-
+mandes vocales, discours). Contrairement aux langages de programmation (Python, Java, C),
+dont la grammaire est fixée à l’avance et non ambiguë, il est flexible, évolue avec ses locuteurs,
+dépend du contexte et peut être ambigu.
+Exemple
+« J’ai vu un homme avec des jumelles. »
+Deux lectures sont possibles :
+(1) j’ai utilisé des jumelles pour observer l’homme ;
+(2) l’homme observé possédait des jumelles.
+Le contexte permet souvent de lever l’ambiguïté. Un compilateur, lui, refuserait une
+instruction ayant deux interprétations possibles.";CH1-Q003;Quelle est la différence entre le langage naturel et les langages de programmation;Comparaison;Moyen;Répondable;CH1-R003;Un langage de programmation a une grammaire fixée à l’avance et non ambiguë. Le langage naturel est flexible, évolue avec ses locuteurs, dépend du contexte et peut être ambigu (ex. : « J’ai vu un homme avec des jumelles » a deux lectures, alors qu’un compilateur refuserait une instruction à deux interprétations).;valide
+1;CH1-P002;5;1.1.2;"Le Traitement automatique du langage naturel (TALN), ou Natural Language Processing
+(NLP), est un domaine de l’intelligence artificielle visant à concevoir des systèmes capables de
+traiter, analyser, interpréter et générer le langage humain. Il se situe à l’intersection de plusieurs
+disciplines :
+• l’informatique : algorithmes, structures de données, efficacité ;
+• la linguistique : morphologie (forme des mots), syntaxe (structure des phrases), sémantique
+(sens), pragmatique (usage en contexte) ;
+• les mathématiques et statistiques : probabilités, algèbre linéaire, optimisation ;
+• l’apprentissage automatique : apprentissage de modèles à partir de données.
+Lorsque l’entrée est un signal audio plutôt qu’un texte, on parle de traitement automatique
+de la parole ; ce domaine voisin partage de nombreux outils avec le NLP (voir section 1.5.4).";CH1-Q004;Dans quelles disciplines le NLP se situe-t-il à l’intersection ?;Énumération;Facile;Répondable;CH1-R004;Le NLP se situe à l’intersection de l’informatique (algorithmes, structures de données, efficacité), de la linguistique (morphologie, syntaxe, sémantique, pragmatique), des mathématiques et statistiques (probabilités, algèbre linéaire, optimisation) et de l’apprentissage automatique (apprentissage de modèles à partir de données).;valide
+1;CH1-P002;5;1.1.2;"Le Traitement automatique du langage naturel (TALN), ou Natural Language Processing
+(NLP), est un domaine de l’intelligence artificielle visant à concevoir des systèmes capables de
+traiter, analyser, interpréter et générer le langage humain. Il se situe à l’intersection de plusieurs
+disciplines :
+• l’informatique : algorithmes, structures de données, efficacité ;
+• la linguistique : morphologie (forme des mots), syntaxe (structure des phrases), sémantique
+(sens), pragmatique (usage en contexte) ;
+• les mathématiques et statistiques : probabilités, algèbre linéaire, optimisation ;
+• l’apprentissage automatique : apprentissage de modèles à partir de données.
+Lorsque l’entrée est un signal audio plutôt qu’un texte, on parle de traitement automatique
+de la parole ; ce domaine voisin partage de nombreux outils avec le NLP (voir section 1.5.4).";CH1-Q005;Que désigne le traitement automatique de la parole et quel est son lien avec le NLP ?;Définition;Moyen;Répondable;CH1-R005;On parle de traitement automatique de la parole lorsque l’entrée est un signal audio plutôt qu’un texte. C’est un domaine voisin du NLP qui partage de nombreux outils avec lui.;valide
+1;CH1-P003;5;1.1.3;"Un ordinateur traite des représentations numériques ; il ne comprend pas spontanément une
+phrase comme un humain. Pour « Le réseau Internet est lent aujourd’hui », un système de
+classification doit représenter le message sous une forme exploitable.
+5";CH1-Q006;Pourquoi un ordinateur ne peut-il pas traiter directement une phrase comme « Le réseau Internet est lent aujourd’hui » ?;Explication;Facile;Répondable;CH1-R006;"Un ordinateur traite des représentations numériques et ne comprend pas spontanément une phrase comme un humain ; un système de classification doit donc représenter le message sous une forme exploitable.";valide
+1;CH1-P004;6;1.1.4;"Soit V un vocabulaire fini de tokens. Un texte est représenté par une séquence de n tokens :
+T = (w1, w2, . . . , wn),
+wi ∈V.
+Un token est un mot, un sous-mot ou un signe de ponctuation, selon la méthode de découpage
+(tokenisation). On note T l’ensemble de toutes les séquences finies de tokens. Une tâche de NLP
+consiste à construire une fonction
+fθ : T →Y,
+ˆy = fθ(T),
+où θ désigne les paramètres du modèle et Y l’ensemble des sorties possibles. Selon la tâche, Y
+peut être un ensemble de classes (classification), une séquence d’étiquettes (une par token) ou un
+autre texte (traduction, résumé).
+Tâche
+Entrée T
+Sortie y
+Classification
+un SMS
+Spam / Non-spam
+Étiquetage de séquence
+« Appelez Awa à 10h »
+une étiquette par mot (per-
+sonne, heure, . . .)
+Génération / traduction
+« Le réseau est disponible
+»
+« The network is available
+»";CH1-Q007;Qu’est-ce qu’un token en NLP ?;Définition;Facile;Répondable;CH1-R007;Un token est un mot, un sous-mot ou un signe de ponctuation, selon la méthode de découpage (tokenisation) utilisée.;valide
+1;CH1-P004;6;1.1.4;"Soit V un vocabulaire fini de tokens. Un texte est représenté par une séquence de n tokens :
+T = (w1, w2, . . . , wn),
+wi ∈V.
+Un token est un mot, un sous-mot ou un signe de ponctuation, selon la méthode de découpage
+(tokenisation). On note T l’ensemble de toutes les séquences finies de tokens. Une tâche de NLP
+consiste à construire une fonction
+fθ : T →Y,
+ˆy = fθ(T),
+où θ désigne les paramètres du modèle et Y l’ensemble des sorties possibles. Selon la tâche, Y
+peut être un ensemble de classes (classification), une séquence d’étiquettes (une par token) ou un
+autre texte (traduction, résumé).
+Tâche
+Entrée T
+Sortie y
+Classification
+un SMS
+Spam / Non-spam
+Étiquetage de séquence
+« Appelez Awa à 10h »
+une étiquette par mot (per-
+sonne, heure, . . .)
+Génération / traduction
+« Le réseau est disponible
+»
+« The network is available
+»";CH1-Q008;Quelles sont les trois tâches NLP présentées dans le tableau et quelle sortie produit chacune ?;Exemple;Moyen;Répondable;CH1-R008;Classification : un SMS → Spam / Non-spam. Étiquetage de séquence : « Appelez Awa à 10h » → une étiquette par mot (personne, heure, …). Génération / traduction : « Le réseau est disponible » → « The network is available ».;valide
+1;CH1-P005;6;1.1.4;"Classification de SMS. On définit Y = {Spam, Non-spam}. Pour « Félicitations ! Vous
+avez gagné 500 000 FCFA. Cliquez ici », supposons (valeurs fictives) :
+P(Spam | T) = 0,96,
+P(Non-spam | T) = 0,04.
+La règle de décision
+ˆy = arg max
+y∈Y P(y | T)
+6";CH1-Q009;Quelle classe la règle de décision choisit-elle pour le SMS « Félicitations ! Vous avez gagné 500 000 FCFA. Cliquez ici » et pourquoi ?;Application;Facile;Répondable;CH1-R009;La règle ŷ = arg max P(y | T) choisit « Spam », car P(Spam | T) = 0,96 est supérieure à P(Non-spam | T) = 0,04.;valide
+1;CH1-P006;7;1.1.5;"Considérons T1 : « Le réseau fonctionne », T2 : « Le réseau est lent », T3 : « Internet fonctionne
+». Après mise en minuscules et suppression du mot « le », fixons le vocabulaire ordonné V =
+(réseau, fonctionne, est, lent, internet), de taille d = 5.
+Texte
+réseau
+fonctionne
+est
+lent
+internet
+T1
+1
+1
+0
+0
+0
+T2
+1
+0
+1
+1
+0
+T3
+0
+1
+0
+0
+1
+Ainsi, x1 = (1, 1, 0, 0, 0), x2 = (1, 0, 1, 1, 0) et x3 = (0, 1, 0, 0, 1). C’est une représentation Bag
+of Words (sac de mots) : chaque composante compte le nombre d’occurrences d’un mot du
+vocabulaire, mais l’ordre des mots est ignoré. « Le chien mord l’homme » et « L’homme mord le
+chien » ont les mêmes comptages malgré des sens différents.";CH1-Q010;Quel est le vecteur Bag of Words de T2 « Le réseau est lent » avec le vocabulaire V = (réseau, fonctionne, est, lent, internet) ?;Calcul;Facile;Répondable;CH1-R010;x2 = (1, 0, 1, 1, 0).;valide
+1;CH1-P006;7;1.1.5;"Considérons T1 : « Le réseau fonctionne », T2 : « Le réseau est lent », T3 : « Internet fonctionne
+». Après mise en minuscules et suppression du mot « le », fixons le vocabulaire ordonné V =
+(réseau, fonctionne, est, lent, internet), de taille d = 5.
+Texte
+réseau
+fonctionne
+est
+lent
+internet
+T1
+1
+1
+0
+0
+0
+T2
+1
+0
+1
+1
+0
+T3
+0
+1
+0
+0
+1
+Ainsi, x1 = (1, 1, 0, 0, 0), x2 = (1, 0, 1, 1, 0) et x3 = (0, 1, 0, 0, 1). C’est une représentation Bag
+of Words (sac de mots) : chaque composante compte le nombre d’occurrences d’un mot du
+vocabulaire, mais l’ordre des mots est ignoré. « Le chien mord l’homme » et « L’homme mord le
+chien » ont les mêmes comptages malgré des sens différents.";CH1-Q011;Quelle limite du sac de mots est illustrée par « Le chien mord l’homme » et « L’homme mord le chien » ?;Explication;Moyen;Répondable;CH1-R011;Le sac de mots ignore l’ordre des mots : ces deux phrases ont les mêmes comptages malgré des sens différents.;valide
+1;CH1-P007;7;1.1.5;"Mesurer la ressemblance entre deux textes.
+Une fois les textes transformés en vecteurs,
+on peut les comparer avec la similarité cosinus :
+cos(x, y) =
+x · y
+∥x∥∥y∥=
+∑︁d
+j=1 xjyj
+√︂∑︁
+j x2
+j
+√︂∑︁
+j y2
+j
+.
+Pour des vecteurs de comptages (composantes positives), elle vaut entre 0 (aucun mot commun)
+et 1 (mêmes proportions de mots).
+Exemple
+x1 · x2 = 1 × 1 + 1 × 0 + 0 + 0 + 0 = 1, ∥x1∥=
+√
+2, ∥x2∥=
+√
+3, donc
+cos(x1, x2) =
+1
+√
+6 ≈0,408.
+De même cos(x1, x3) =
+1
+√
+2
+√
+2 = 0,5 et cos(x2, x3) = 0.
+Selon cette mesure, T1 ressemble davantage à T3 (« fonctionne » en commun) qu’à T2, et
+T2 et T3 n’ont rien en commun. Pourtant, « réseau » et « internet » sont proches par le
+sens : le sac de mots ne capture pas la synonymie. Les représentations vectorielles denses
+(embeddings, chapitres suivants) répondent à cette limite.";CH1-Q012;Quelle est la formule de la similarité cosinus et entre quelles valeurs varie-t-elle pour des vecteurs de comptages ?;Définition;Moyen;Répondable;CH1-R012;cos(x, y) = (x · y) / (‖x‖ ‖y‖) = Σ xj yj / (√Σ xj² · √Σ yj²). Pour des vecteurs de comptages (composantes positives), elle vaut entre 0 (aucun mot commun) et 1 (mêmes proportions de mots).;valide
+1;CH1-P007;7;1.1.5;"Mesurer la ressemblance entre deux textes.
+Une fois les textes transformés en vecteurs,
+on peut les comparer avec la similarité cosinus :
+cos(x, y) =
+x · y
+∥x∥∥y∥=
+∑︁d
+j=1 xjyj
+√︂∑︁
+j x2
+j
+√︂∑︁
+j y2
+j
+.
+Pour des vecteurs de comptages (composantes positives), elle vaut entre 0 (aucun mot commun)
+et 1 (mêmes proportions de mots).
+Exemple
+x1 · x2 = 1 × 1 + 1 × 0 + 0 + 0 + 0 = 1, ∥x1∥=
+√
+2, ∥x2∥=
+√
+3, donc
+cos(x1, x2) =
+1
+√
+6 ≈0,408.
+De même cos(x1, x3) =
+1
+√
+2
+√
+2 = 0,5 et cos(x2, x3) = 0.
+Selon cette mesure, T1 ressemble davantage à T3 (« fonctionne » en commun) qu’à T2, et
+T2 et T3 n’ont rien en commun. Pourtant, « réseau » et « internet » sont proches par le
+sens : le sac de mots ne capture pas la synonymie. Les représentations vectorielles denses
+(embeddings, chapitres suivants) répondent à cette limite.";CH1-Q013;Que valent cos(x1, x2) et cos(x1, x3), et pourquoi T1 ressemble-t-il davantage à T3 qu’à T2 ?;Calcul;Difficile;Répondable;CH1-R013;cos(x1, x2) = 1/√6 ≈ 0,408 et cos(x1, x3) = 0,5. T1 ressemble davantage à T3 car ils ont le mot « fonctionne » en commun. Cependant « réseau » et « internet » sont proches par le sens, ce que le sac de mots ne capture pas (synonymie).;valide
+1;CH1-P008;7;1.1.6;"Un ensemble d’apprentissage supervisé contient N couples texte-étiquette :
+D = {(Ti, yi)}N
+i=1.
+On cherche les paramètres minimisant la perte moyenne (risque empirique) :
+θ∗= arg min
+θ
+1
+N
+N
+∑︂
+i=1
+L
+(︁fθ(Ti), yi
+)︁.
+7";CH1-Q014;Que cherche-t-on à minimiser lors de l’apprentissage supervisé et comment l’exprime-t-on ?;Définition;Moyen;Répondable;CH1-R014;On cherche les paramètres θ qui minimisent la perte moyenne (risque empirique) : θ* = arg min_θ (1/N) Σ L(fθ(Ti), yi) sur l’ensemble d’apprentissage D = {(Ti, yi)}.;valide
+1;CH1-P009;8;1.1.6;"Un premier modèle : la régression logistique.
+Pour une classification binaire (y ∈{0, 1}),
+on combine la représentation x du texte avec un vecteur de poids w ∈Rd et un biais b, puis on
+transforme le score obtenu en probabilité par la fonction sigmoïde :
+z = w · x + b,
+p = P(y = 1 | T) = σ(z) =
+1
+1 + e−z ∈]0, 1[.
+Ici θ = (w, b). Un poids positif augmente la probabilité de la classe 1 lorsque le mot est présent ;
+un poids négatif la diminue.
+Exemple
+On veut détecter les messages signalant un problème réseau (classe 1). Avec le vocabulaire
+V précédent, supposons qu’un entraînement ait donné (valeurs fictives)
+w = (0,5; −2; 0; 2; 0),
+b = −1.
+• T2 « Le réseau est lent » : z = 0,5 + 0 + 2 −1 = 1,5, d’où p = σ(1,5) ≈0,818 ⇒problème
+réseau.
+• T1 « Le réseau fonctionne » : z = 0,5 −2 −1 = −2,5, d’où p ≈0,076 ⇒pas de problème.
+• T3 « Internet fonctionne » : z = −2 −1 = −3, d’où p ≈0,047.
+Le mot « lent » (w4 = 2) pousse vers la classe 1, le mot « fonctionne » (w2 = −2) vers
+la classe 0. Contrairement à une règle écrite à la main, ces poids sont appris à partir des
+données.";CH1-Q015;Comment la régression logistique calcule-t-elle la probabilité de la classe 1 ?;Explication;Moyen;Répondable;CH1-R015;Elle calcule le score z = w · x + b (représentation x du texte, poids w, biais b), puis le transforme en probabilité par la sigmoïde : p = P(y = 1 | T) = σ(z) = 1 / (1 + e^(−z)), avec θ = (w, b).;valide
+1;CH1-P010;8;1.1.6;"La fonction de perte.
+Pour une classification binaire, on utilise l’entropie croisée binaire :
+L(y, p) = −
+[︁y ln p + (1 −y) ln(1 −p)
+]︁,
+y ∈{0, 1},
+0 < p < 1.
+Si y = 1, la perte se réduit à −ln p ; si y = 0, à −ln(1 −p). Pour y = 1 et p = 0,9, la perte vaut
+−ln(0,9) ≈0,105 ; pour p = 0,1, elle vaut −ln(0,1) ≈2,303. Une prédiction erronée et confiante
+est donc fortement pénalisée, et la perte tend vers +∞lorsque p →0.
+Avec K > 2 classes, le modèle produit une distribution (p1, . . . , pK) et la perte devient L = −ln py,
+où py est la probabilité attribuée à la bonne classe.";CH1-Q016;Que vaut la perte d’entropie croisée pour y = 1 et p = 0,1, et que montre ce résultat ?;Calcul;Moyen;Répondable;CH1-R016;− ln(0,1) ≈ 2,303. Une prédiction erronée et confiante est fortement pénalisée, et la perte tend vers +∞ lorsque p → 0.;valide
+1;CH1-P012;9;1.1.7;"Sortie attendue : les deux premiers messages sont classés « Problème réseau », le troisième
+« Autre message ». C’est une méthode à règles, et non un apprentissage automatique. Elle
+présente plusieurs défauts :
+• recherche de sous-chaînes : le test mot in texte cherche des caractères, pas des mots. «
+Ce service est excellent » contient « lent » et serait classé « Problème réseau » ;
+• négation : « Le réseau n’est pas lent » est classé « Problème réseau » ;
+• variations : « cnx », « rezo », fautes de frappe ou messages dans une autre langue ne sont
+pas reconnus ;
+• maintenance : chaque nouveau cas impose d’écrire une nouvelle règle.";CH1-Q017;Quels sont les défauts de la première fonction classifier_message, fondée sur des règles ?;Énumération;Moyen;Répondable;CH1-R017;(1) Recherche de sous-chaînes : « mot in texte » cherche des caractères, pas des mots (« excellent » contient « lent »). (2) Négation : « Le réseau n’est pas lent » est classé « Problème réseau ». (3) Variations : « cnx », « rezo », fautes de frappe ou autre langue non reconnus. (4) Maintenance : chaque nouveau cas impose une nouvelle règle.;valide
+1;CH1-P013;10;1.2.1;"Années 1950 : naissance de la traduction automatique et du questionnement sur l’intelligence
+des machines (test de Turing, 1950). La démonstration Georgetown–IBM (1954) traduit auto-
+matiquement une soixantaine de phrases du russe vers l’anglais et suscite un grand optimisme.
+En 1957, Chomsky propose une théorie formelle de la syntaxe (grammaires génératives) qui
+influencera durablement le domaine.
+• Années 1960–1980 : systèmes à règles, grammaires et dictionnaires. ELIZA (1966) simule
+une conversation par transformations de motifs, sans compréhension profonde. La même année,
+le rapport ALPAC juge les progrès de la traduction automatique décevants, ce qui entraîne
+une forte réduction des financements. Des systèmes comme SHRDLU (vers 1970) montrent
+qu’une machine peut dialoguer dans un « micro-monde » très restreint, mais ces approches se
+généralisent mal.
+• Fin des années 1980–2000 : montée des approches statistiques, d’abord en reconnaissance
+de la parole puis en traduction : modèles de Markov cachés, n-grammes, modèles probabilistes
+et apprentissage supervisé sur de grands corpus. L’idée clé : apprendre à partir des données
+plutôt qu’écrire les règles à la main.
+• Années 2010 : embeddings distribués, réseaux de neurones récurrents, LSTM et modèles
+séquence-à-séquence (2014) ; Word2Vec (2013) popularise les vecteurs de mots. Le mécanisme
+d’attention (2014–2015) améliore nettement la traduction neuronale.
+• Depuis 2017 : l’architecture Transformer, fondée entièrement sur l’attention ; BERT (2018),
+modèles GPT et grands modèles de langage (LLM), pré-entraînés sur d’immenses corpus puis
+adaptés, capables d’effectuer de nombreuses tâches à partir d’instructions. Le grand public les
+découvre massivement avec les assistants conversationnels à partir de 2022.
+LLM
+LLM@arity=0
+LLM@>0";CH1-Q018;Quel montant de financement a été supprimé à la suite du rapport ALPAC ?;Fait;Moyen;Non répondable;CH1-R018;Le passage ne donne aucun montant : il indique seulement que le rapport ALPAC (1966) a jugé les progrès décevants, ce qui a entraîné une forte réduction des financements.;valide
+1;CH1-P015;11;1.2.2;"précédent, et la probabilité s’estime par comptage (maximum de vraisemblance) :
+ˆP(wi | wi−1) = c(wi−1, wi)
+c(wi−1)
+,
+où c(·) désigne le nombre d’occurrences dans le corpus. On ajoute des symboles de début <s> et
+de fin </s> de phrase.
+Exemple
+Corpus (en minuscules) : « le réseau est lent », « le réseau fonctionne », « internet est lent
+».
+Comptages utiles : c(<s>) = 3, c(<s>, le) = 2, c(le) = 2, c(le, réseau) = 2, c(réseau) = 2,
+c(réseau, est) = 1, c(est) = 2, c(est, lent) = 2, c(lent) = 2, c(lent, </s>) = 2.
+Pour la phrase « le réseau est lent » :
+P =
+2
+3
+⏞⏟⏟⏞
+P(le|<s>)
+×
+2
+2
+⏞⏟⏟⏞
+P(réseau|le)
+×
+1
+2
+⏞⏟⏟⏞
+P(est|réseau)
+×
+2
+2
+⏞⏟⏟⏞
+P(lent|est)
+×
+2
+2
+⏞⏟⏟⏞
+P(</s>|lent)
+= 1
+3.
+En revanche, « le réseau est rapide » reçoit une probabilité nulle, car le bigramme (est,
+rapide) n’a jamais été observé. Pour éviter ce problème, on utilise un lissage, par exemple
+le lissage de Laplace :
+ˆPLaplace(wi | wi−1) = c(wi−1, wi) + 1
+c(wi−1) + |V| .
+Les modèles neuronaux remplacent les comptages par des représentations continues apprises, qui
+permettent de généraliser à des séquences jamais vues ; les Transformers utilisent l’attention
+pour pondérer les interactions entre tous les tokens du contexte, et non seulement les k −1
+derniers. Les LLM actuels restent, au fond, des modèles qui estiment P(wi | w<i) : ils prédisent
+le token suivant.";CH1-Q019;Comment estime-t-on P̂(wi | wi−1) dans un modèle bigramme ?;Définition;Moyen;Répondable;CH1-R019;Par comptage (maximum de vraisemblance) : P̂(wi | wi−1) = c(wi−1, wi) / c(wi−1), où c(·) est le nombre d’occurrences dans le corpus, en ajoutant les symboles de début <s> et de fin </s> de phrase.;valide
+1;CH1-P015;11;1.2.2;"précédent, et la probabilité s’estime par comptage (maximum de vraisemblance) :
+ˆP(wi | wi−1) = c(wi−1, wi)
+c(wi−1)
+,
+où c(·) désigne le nombre d’occurrences dans le corpus. On ajoute des symboles de début <s> et
+de fin </s> de phrase.
+Exemple
+Corpus (en minuscules) : « le réseau est lent », « le réseau fonctionne », « internet est lent
+».
+Comptages utiles : c(<s>) = 3, c(<s>, le) = 2, c(le) = 2, c(le, réseau) = 2, c(réseau) = 2,
+c(réseau, est) = 1, c(est) = 2, c(est, lent) = 2, c(lent) = 2, c(lent, </s>) = 2.
+Pour la phrase « le réseau est lent » :
+P =
+2
+3
+⏞⏟⏟⏞
+P(le|<s>)
+×
+2
+2
+⏞⏟⏟⏞
+P(réseau|le)
+×
+1
+2
+⏞⏟⏟⏞
+P(est|réseau)
+×
+2
+2
+⏞⏟⏟⏞
+P(lent|est)
+×
+2
+2
+⏞⏟⏟⏞
+P(</s>|lent)
+= 1
+3.
+En revanche, « le réseau est rapide » reçoit une probabilité nulle, car le bigramme (est,
+rapide) n’a jamais été observé. Pour éviter ce problème, on utilise un lissage, par exemple
+le lissage de Laplace :
+ˆPLaplace(wi | wi−1) = c(wi−1, wi) + 1
+c(wi−1) + |V| .
+Les modèles neuronaux remplacent les comptages par des représentations continues apprises, qui
+permettent de généraliser à des séquences jamais vues ; les Transformers utilisent l’attention
+pour pondérer les interactions entre tous les tokens du contexte, et non seulement les k −1
+derniers. Les LLM actuels restent, au fond, des modèles qui estiment P(wi | w<i) : ils prédisent
+le token suivant.";CH1-Q020;Pourquoi « le réseau est rapide » reçoit-il une probabilité nulle et comment éviter ce problème ?;Cause et solution;Difficile;Répondable;CH1-R020;Parce que le bigramme (est, rapide) n’a jamais été observé dans le corpus. On utilise un lissage, par exemple celui de Laplace : P̂_Laplace(wi | wi−1) = (c(wi−1, wi) + 1) / (c(wi−1) + |V|).;valide
+1;CH1-P016;11;1.3;"NLP est le domaine global du traitement du langage. NLU (Natural Language Understanding)
+concerne l’interprétation du sens et de l’intention. NLG (Natural Language Generation)
+concerne la production de texte linguistiquement cohérent à partir d’informations ou d’un
+contexte.
+Notion
+Question principale
+Exemple
+NLP
+Comment traiter du langage ?
+Analyser des SMS et les classer
+NLU
+Que signifie le message ?
+« Mon forfait est épuisé » →de-
+mande liée au crédit de données
+NLG
+Comment formuler une ré-
+ponse ?
+« Votre forfait est épuisé. Voici les
+options de renouvellement. »
+Requête
+utilisateur
+NLU
+intention,
+entités
+Action
+(base de
+données,
+service)
+NLG
+réponse
+11";CH1-Q021;Quelle est la différence entre NLU et NLG ?;Comparaison;Facile;Répondable;CH1-R021;"Le NLU (Natural Language Understanding) concerne l’interprétation du sens et de l’intention ; le NLG (Natural Language Generation) concerne la production de texte linguistiquement cohérent à partir d’informations ou d’un contexte.";valide
+1;CH1-P018;12;1.4;"1.4 Difficultés du langage humain
+1.4.1 Ambiguïté lexicale et syntaxique
+Un même mot peut avoir plusieurs sens : « avocat » (fruit ou juriste), « souris » (animal ou
+périphérique), « réseau » (télécommunications, routier, social). C’est la polysémie ou
+l’homonymie. Une même phrase peut aussi posséder plusieurs analyses grammaticales, comme
+l’exemple des jumelles : c’est l’ambiguïté syntaxique.
+1.4.2 Coréférence
+« Le technicien a appelé le client car il était absent. » Qui était absent ? Résoudre à quoi renvoie
+un pronom (la coréférence) demande souvent une connaissance du monde.
+1.4.3 Contexte, implicite et pragmatique
+« Il fait froid ici » peut être une simple observation ou une demande indirecte de fermer une
+fenêtre. Le système doit parfois inférer une intention non explicitement exprimée.
+1.4.4 Négation, ironie et sentiments
+« Ce service est excellent » et « Ce service n’est pas excellent » diffèrent par la négation. «
+Génial, encore une panne ! » peut être ironique et exprimer un sentiment négatif malgré « génial
+».
+12";CH1-Q022;Pourquoi la phrase « Le technicien a appelé le client car il était absent » est-elle difficile à traiter pour une machine ?;Exemple;Moyen;Répondable;CH1-R022;Elle pose un problème de coréférence : on ne sait pas si « il » renvoie au technicien ou au client. Résoudre à quoi renvoie un pronom demande souvent une connaissance du monde.;valide
+1;CH1-P019;13;1.4.5;"1.4.5 Variations linguistiques et multilinguisme
+Fautes d’orthographe, abréviations SMS (« bjr », « stp », « cc »), alternance de langues au sein
+d’une même phrase (code-switching, très fréquente entre le français et les langues nationales),
+accents, variétés dialectales rendent l’analyse difficile.
+Les langues nationales burkinabè posent des défis spécifiques :
+• peu de données : corpus écrits et oraux annotés rares, ce qui en fait des langues peu dotées ;
+• orthographe : conventions d’écriture parfois peu pratiquées par les locuteurs, d’où une grande
+variabilité dans les textes réels ;
+• tons : le mooré et le dioula sont des langues tonales, où la hauteur de la voix peut distinguer
+des mots ; or l’écriture usuelle ne note pas toujours les tons, ce qui crée des ambiguïtés à l’écrit
+et complique la synthèse vocale ;
+• oralité : une grande partie des usages est orale, ce qui place la reconnaissance et la synthèse
+de la parole au cœur des applications utiles.
+Ces langues constituent des cas d’étude importants pour la constitution de ressources et
+l’évaluation équitable des systèmes.";CH1-Q023;Quels défis spécifiques les langues nationales burkinabè posent-elles au NLP ?;Énumération;Moyen;Répondable;CH1-R023;(1) Peu de données : corpus écrits et oraux annotés rares (langues peu dotées). (2) Orthographe : conventions peu pratiquées, d’où une grande variabilité. (3) Tons : le mooré et le dioula sont tonaux et l’écriture usuelle ne note pas toujours les tons, ce qui crée des ambiguïtés et complique la synthèse vocale. (4) Oralité : une grande partie des usages est orale.;valide
+1;CH1-P021;13;1.4.7;"1.4.7 Vie privée et éthique
+Les textes et enregistrements vocaux contiennent souvent des données personnelles : noms,
+numéros de téléphone, lieux, état de santé. La voix elle-même permet d’identifier une personne.
+Collecter, stocker et exploiter ces données impose de respecter la réglementation et de prévoir
+des mesures de protection (consentement, minimisation, anonymisation).";CH1-Q024;Quelle loi burkinabè précise encadre la protection des données personnelles ?;Fait;Facile;Non répondable;CH1-R024;Le passage ne cite aucune loi précise : il indique seulement qu’il faut respecter la réglementation et prévoir des mesures de protection (consentement, minimisation, anonymisation).;valide
+1;CH1-P024;14;1.5.3;"1.5.3 Analyse de sentiments et évaluation d’un classifieur
+On associe à un texte une polarité y ∈{positif, neutre, négatif}. Par exemple, « La couverture
+réseau est excellente » est probablement positif ; « La connexion coupe sans arrêt » est négatif.
+Pour évaluer un classifieur, on compare ses prédictions aux vraies étiquettes sur un ensemble de
+test. Pour une classe donnée (dite « positive »), on compte :
+Prédit positif
+Prédit négatif
+Réellement positif
+V P (vrais positifs)
+FN (faux négatifs)
+Réellement négatif
+FP (faux positifs)
+V N (vrais négatifs)
+On définit alors :
+Exactitude =
+V P + V N
+V P + V N + FP + FN ,
+Précision =
+V P
+V P + FP ,
+Rappel =
+V P
+V P + FN ,
+F1 = 2 Précision · Rappel
+Précision + Rappel =
+2 V P
+2 V P + FP + FN .
+Les dénominateurs doivent être non nuls. La précision répond à « parmi ce que le modèle a
+signalé, quelle part est correcte ? » ; le rappel à « parmi les vrais cas, quelle part le modèle
+a-t-il trouvée ? ».
+Attention au vocabulaire : l’anglais accuracy se traduit par exactitude (ou taux de bonnes
+classifications), tandis que precision se traduit par précision. Les deux notions sont différentes.
+Avec plus de deux classes (positif, neutre, négatif), on calcule précision, rappel et F1 pour
+chaque classe, en la considérant comme la classe positive et toutes les autres comme négatives,
+puis on fait la moyenne (moyenne macro).";CH1-Q025;Quelle différence y a-t-il entre l’exactitude (accuracy) et la précision ?;Comparaison;Moyen;Répondable;CH1-R025;Exactitude = (VP + VN) / (VP + VN + FP + FN), soit le taux de bonnes classifications. Précision = VP / (VP + FP), soit la part correcte parmi ce que le modèle a signalé comme positif. Ce sont deux notions différentes.;à valider
+2;CH2-P001;5;1.1.1;Le prétraitement des textes (Text Preprocessing) désigne l’ensemble des opérations appliquées à des données textuelles brutes afin de les nettoyer, les organiser et les transformer en une forme adaptée à leur analyse par un système informatique. Dans les applications réelles, les textes contiennent souvent des éléments qui compliquent leur exploitation automatique : erreurs orthographiques, abréviations, variations de casse, ponctuation, caractères spéciaux, emojis et différences de structure grammaticale. Considérons le message suivant : « Bjr ! ! ! Ma CONNEXION internet est trèèès lente [emoji colère] ! ! ! » Pour un être humain, ce message exprime une insatisfaction concernant la qualité d’une connexion Internet. Un système NLP peut commencer par effectuer certaines transformations : Étape                             Résultat;CH2-Q001;Qu’est-ce que le prétraitement des textes (Text Preprocessing) en NLP ?;définition;facile;répondable;CH2-R001;C’est l’ensemble des opérations appliquées à des données textuelles brutes afin de les nettoyer, les organiser et les transformer en une forme adaptée à leur analyse par un système informatique.;à valider
+2;CH2-P002;5;1.1.1;Attention : les transformations doivent être choisies selon l’application. Dans une tâche d’analyse des sentiments, supprimer l’emoji de colère, les points d’exclamation ou le mot « très » pourrait faire perdre des informations importantes. Il n’existe pas de prétraitement universel : il existe un prétraitement adapté à une tâche.;CH2-Q002;Pourquoi n’existe-t-il pas de prétraitement universel, et quel risque y a-t-il à supprimer l’emoji de colère ou le mot « très » en analyse de sentiments ?;explication;moyenne;répondable;CH2-R002;Les transformations doivent être choisies selon l’application. En analyse de sentiments, supprimer l’emoji de colère, les points d’exclamation ou le mot « très » peut faire perdre des informations importantes. Il n’existe donc pas de prétraitement universel, seulement un prétraitement adapté à une tâche.;à valider
+2;CH2-P003;6;1.1.2;Le prétraitement selon le type de modèle. Les modèles classiques fondés sur des comptages de mots (sac de mots, TF-IDF, chapitre suivant) bénéficient d’un prétraitement poussé, car chaque forme différente crée une nouvelle dimension. Les modèles neuronaux récents (Transformers) utilisent en revanche leur propre tokeniseur en sous-mots et un prétraitement minimal : supprimer les mots vides ou raciniser les mots leur ferait perdre de l’information qu’ils savent exploiter.;CH2-Q003;Pourquoi les modèles classiques à comptage de mots bénéficient-ils d’un prétraitement poussé, alors que les Transformers utilisent un prétraitement minimal ?;comparaison;moyenne;répondable;CH2-R003;"Pour les modèles à comptage (sac de mots, TF-IDF), chaque forme différente crée une nouvelle dimension, d’où l’intérêt d’un prétraitement poussé. Les Transformers utilisent leur propre tokeniseur en sous-mots ; supprimer les mots vides ou raciniser les mots leur ferait perdre de l’information qu’ils savent exploiter.";à valider
+2;CH2-P004;6;1.1.3;Un corpus est un ensemble structuré de textes utilisés pour l’analyse linguistique, l’entraînement ou l’évaluation d’un système NLP. Chaque texte du corpus est appelé document : un SMS, un tweet, un article ou un livre, selon l’application. Mathématiquement, nous pouvons représenter un corpus par : C = {D1 , D2 , . . . , DN } où Di représente un document et N le nombre total de documents. Considérons un corpus de quatre SMS : D1 = « Internet est lent » D2 = « Le réseau fonctionne » D3 = « Ma connexion est coupée »;CH2-Q004;Comment définit-on un corpus et un document, et comment représente-t-on mathématiquement un corpus ?;définition;facile;répondable;CH2-R004;Un corpus est un ensemble structuré de textes utilisés pour l’analyse linguistique, l’entraînement ou l’évaluation d’un système NLP. Chaque texte du corpus est un document (un SMS, un tweet, un article ou un livre). Mathématiquement, C = {D1, D2, …, DN}, où Di est un document et N le nombre total de documents.;à valider
+2;CH2-P005;7;1.1.4;En utilisant les quatre SMS précédents, avec conversion en minuscules et découpage par espaces, nous obtenons : V = {internet, est, lent, le, réseau, fonctionne, ma, connexion, coupée} La taille du vocabulaire est : |V | = 9 Le symbole |V | désigne le nombre d’éléments distincts du vocabulaire. Il faut bien distinguer les occurrences (14 tokens au total) des types (9 formes distinctes) : « est » apparaît trois fois mais ne compte qu’une fois dans V . Sans la conversion en minuscules, « Le » et « le » ne se distingueraient pas ici (tous deux en début de phrase), mais « Internet » et « internet » le seraient s’ils apparaissaient tous deux : le vocabulaire dépend des choix de prétraitement.;CH2-Q005;Quelle est la taille du vocabulaire du corpus de quatre SMS, et quelle différence fait-on entre occurrences et types ?;calcul;moyenne;répondable;CH2-R005;"La taille du vocabulaire est |V| = 9. Les occurrences sont les 14 tokens au total ; les types sont les 9 formes distinctes. Par exemple, « est » apparaît trois fois mais ne compte qu’une fois dans V.";à valider
+2;CH2-P006;7;1.1.5;L’ordre des opérations compte. La composition de fonctions n’est en général pas commuta- tive : f2 ◦ f1 ̸= f1 ◦ f2 . Exemple Soit « Le réseau est lent », avec la liste de mots vides S = {le, est}. Ordre A (minuscules puis filtrage) : « le réseau est lent » → [réseau, lent]. Ordre B (filtrage puis minuscules) : « Le » n’appartient pas à S (majuscule), il est conservé → [le, réseau, lent]. Les deux chaînes produisent des résultats différents. En pratique, on normalise la casse avant tout filtrage par liste. Filtrage     Racinisation;CH2-Q006;Pourquoi l’ordre des opérations de prétraitement compte-t-il, et quel ordre applique-t-on pour la casse et le filtrage des mots vides ?;explication;moyenne;répondable;CH2-R006;La composition de fonctions n’est en général pas commutative (f2 ∘ f1 ≠ f1 ∘ f2). Avec S = {le, est} : minuscules puis filtrage donne [réseau, lent], alors que filtrage puis minuscules donne [le, réseau, lent], car « Le » (majuscule) n’appartient pas à S. En pratique, on normalise la casse avant tout filtrage par liste.;à valider
+2;CH2-P007;9;1.2.1;La tokenisation est l’opération qui découpe un texte en unités élémentaires appelées tokens. Selon le niveau choisi, un token est une phrase, un mot, un sous-mot ou un caractère. C’est presque toujours la première étape structurante d’une chaîne NLP : toutes les étapes suivantes (comptage, filtrage, étiquetage) travaillent sur des tokens.;CH2-Q007;Qu’est-ce que la tokenisation et quels types d’unités (tokens) peut-on obtenir ?;définition;facile;répondable;CH2-R007;La tokenisation est l’opération qui découpe un texte en unités élémentaires appelées tokens. Selon le niveau choisi, un token est une phrase, un mot, un sous-mot ou un caractère. C’est presque toujours la première étape d’une chaîne NLP, les étapes suivantes (comptage, filtrage, étiquetage) travaillant sur des tokens.;à valider
+2;CH2-P008;9;1.2.3;"Découper en phrases semble simple : il suffirait de couper après « . », « ! » et « ? ». Mais le point a d’autres usages. import re txt = ""M. Ouédraogo est arrivé. Le débit est de 3.5 Mb/s. Merci !"" print(re.split(r""(?<=[.!?])\s+"", txt)) [’M.’, ’Ouédraogo est arrivé.’, ’Le débit est de 3.5 Mb/s.’, ’Merci !’] L’expression (?<=[.!?])\s+ coupe sur les espaces précédés d’un signe de fin de phrase. « 3.5 »";CH2-Q008;Pourquoi ne suffit-il pas de couper après « . », « ! » et « ? » pour découper un texte en phrases ?;explication;moyenne;répondable;CH2-R008;Parce que le point a d’autres usages : dans l’exemple, « M. » (abréviation) est séparé de « Ouédraogo » alors que ce n’est pas une fin de phrase, et « 3.5 » est un nombre contenant un point. L’expression (?<=[.!?])\s+ coupe uniquement sur les espaces précédés d’un signe de fin de phrase.;à valider
+2;CH2-P009;9;1.2.4;"Le découpage par espaces (split()) est insuffisant en français pour plusieurs raisons : • élisions : « l’internet », « j’ai », « c’est » contiennent deux mots ; • mots composés : « aujourd’hui », « peut-être », « Bobo-Dioulasso » forment une seule unité ; • ponctuation collée : « réseau, » ou « lent. » ; • nombres et montants : « 5 000 FCFA » contient un espace interne ; • éléments spéciaux : adresses électroniques, URL, numéros de téléphone, emojis, mots-dièses. 9";CH2-Q009;Pourquoi le découpage par espaces (split()) est-il insuffisant en français ? Citez au moins trois raisons.;factuelle;facile;répondable;CH2-R009;"Raisons possibles : les élisions (« l’internet », « j’ai », « c’est » contiennent deux mots) ; les mots composés (« aujourd’hui », « peut-être », « Bobo-Dioulasso » forment une seule unité) ; la ponctuation collée (« réseau, », « lent. ») ; les nombres et montants (« 5 000 FCFA » contient un espace interne) ; les éléments spéciaux (adresses électroniques, URL, numéros de téléphone, emojis, mots-dièses).";à valider
+2;CH2-P010;10;1.2.5;Plus un corpus est grand, plus il contient de mots différents : noms propres, fautes de frappe, néologismes, formes conjuguées. Empiriquement, la taille du vocabulaire suit la loi de Heaps : |V | ≈ K nβ ,     0 < β < 1, où n est le nombre total de tokens et K, β des constantes dépendant de la langue et du corpus (β vaut souvent entre 0,4 et 0,6). Le vocabulaire ne cesse donc jamais de croître. Conséquence : un modèle entraîné sur un vocabulaire de mots rencontrera inévitablement des mots hors vocabulaire (out-of-vocabulary, OOV) qu’il ne sait pas représenter.;CH2-Q010;Que dit la loi de Heaps et quelle conséquence a-t-elle sur les mots hors vocabulaire (OOV) ?;explication;moyenne;répondable;CH2-R010;La loi de Heaps indique que la taille du vocabulaire suit |V| ≈ K·n^β avec 0 < β < 1, où n est le nombre total de tokens et K, β des constantes dépendant de la langue et du corpus (β vaut souvent entre 0,4 et 0,6). Le vocabulaire ne cesse donc de croître : un modèle entraîné sur un vocabulaire de mots rencontrera inévitablement des mots hors vocabulaire (OOV) qu’il ne sait pas représenter.;à valider
+2;CH2-P011;10;1.2.6;"1.2.6 Tokenisation en sous-mots : l’algorithme BPE La tokenisation en sous-mots offre un compromis entre mots (vocabulaire énorme, mots inconnus) et caractères (séquences très longues, unités peu porteuses de sens). Les mots fréquents restent entiers ; les mots rares sont découpés en morceaux connus. C’est la méthode utilisée par la plupart des Transformers. L’algorithme BPE (Byte Pair Encoding) procède ainsi : 1. découper chaque mot du corpus en caractères, avec un symbole de fin de mot _ ; 2. compter toutes les paires de symboles adjacents, pondérées par la fréquence des mots ; 3. fusionner la paire la plus fréquente en un nouveau symbole et l’ajouter au vocabulaire ; 4. répéter les étapes 2 et 3 jusqu’à atteindre le nombre de fusions souhaité. Exemple";CH2-Q011;Quelles sont les étapes de l’algorithme BPE (Byte Pair Encoding) ?;procédure;moyenne;répondable;CH2-R011;"1) Découper chaque mot du corpus en caractères, avec un symbole de fin de mot _ ; 2) compter toutes les paires de symboles adjacents, pondérées par la fréquence des mots ; 3) fusionner la paire la plus fréquente en un nouveau symbole et l’ajouter au vocabulaire ; 4) répéter les étapes 2 et 3 jusqu’à atteindre le nombre de fusions souhaité.";à valider
+2;CH2-P012;11;1.2.6;"Application à un mot nouveau. « lentement » n’apparaît pas dans le corpus. On applique les fusions apprises dans l’ordre : (e,n)                        (en,t) l e n t e m e n t _ −−−→ l en t e m en t _ −−−→ l ent e m ent _ (l,ent)                   (lent,e) −−−−→ lent e m ent _ −−−−→ lente m ent _ Le mot inconnu est représenté par des unités connues : lente, m, ent, _. Aucun mot n’est plus jamais « hors vocabulaire », puisque, au pire, on retombe sur les caractères. D’autres variantes existent (WordPiece pour BERT, Unigram/SentencePiece) ; le principe reste d’apprendre les unités à partir des fréquences du corpus. Équité entre langues. Un tokeniseur appris surtout sur de l’anglais et du français découpe";CH2-Q012;Comment BPE représente-t-il le mot nouveau « lentement », et pourquoi plus aucun mot n’est-il « hors vocabulaire » ?;calcul;difficile;répondable;CH2-R012;On applique les fusions apprises dans l’ordre : (e,n), (en,t), (l,ent), (lent,e). Le mot « l e n t e m e n t _ » devient « lente m ent _ » : il est représenté par les unités connues lente, m, ent et _. Aucun mot n’est plus hors vocabulaire puisque, au pire, on retombe sur les caractères.;à valider
+2;CH2-P013;11;1.3.1;1.3.1 Conversion en minuscules « Réseau », « RÉSEAU » et « réseau » deviennent « réseau ». Cas où la casse est informative : noms propres (« Orange » l’opérateur / « orange »), acronymes (« US » / « us »), messages entièrement en majuscules, qui traduisent souvent de la colère en analyse de sentiments. 11;CH2-Q013;Pourquoi la conversion en minuscules peut-elle être contre-productive dans certains cas ? Donnez des exemples.;explication;facile;répondable;CH2-R013;La conversion ramène « Réseau », « RÉSEAU » et « réseau » à « réseau », mais la casse peut être informative : noms propres (« Orange » l’opérateur / « orange »), acronymes (« US » / « us »), et messages entièrement en majuscules, qui traduisent souvent de la colère en analyse de sentiments.;à valider
+2;CH2-P014;12;1.3.3;"Piège Unicode. Un « é » peut être codé par un seul caractère (U+00E9) ou par « e » suivi d’un accent combinant (U+0301). À l’écran, c’est identique ; pour l’ordinateur, ce sont deux chaînes différentes : a = ""é""; b = ""e\u0301"" print(a == b, len(a), len(b))                               # False 1 2 print(unicodedata.normalize(""NFC"", b) == a)                 # True Il faut donc toujours appliquer une normalisation Unicode (NFC en général) en tout début de chaîne. Ce point est particulièrement important pour les langues nationales dont l’écriture utilise des lettres spéciales et des diacritiques.";CH2-Q014;Quel est le piège Unicode lié au caractère « é » et comment l’éviter ?;explication;moyenne;répondable;CH2-R014;"Un « é » peut être codé par un seul caractère (U+00E9) ou par « e » suivi d’un accent combinant (U+0301). À l’écran c’est identique, mais pour l’ordinateur ce sont deux chaînes différentes (a == b donne False ; longueurs 1 et 2). Il faut appliquer une normalisation Unicode (NFC en général) en tout début de chaîne, ce qui est particulièrement important pour les langues nationales utilisant des lettres spéciales et des diacritiques.";à valider
+2;CH2-P015;12;1.3.2;Les éléments structurés sont souvent remplacés par des jetons génériques (placeholders) : une URL devient <url>, un numéro de téléphone <tel>, un nombre <num>. On conserve ainsi l’information « il y a un numéro de téléphone dans ce message » sans multiplier les entrées du vocabulaire. Cette technique protège aussi les données personnelles : un corpus où les numéros ont été remplacés par <tel> peut être partagé avec moins de risques.;CH2-Q015;À quoi servent les jetons génériques (placeholders) comme <url>, <tel> et <num> ?;factuelle;facile;répondable;CH2-R015;Ils remplacent les éléments structurés (une URL devient <url>, un numéro de téléphone <tel>, un nombre <num>). On conserve l’information « il y a un numéro de téléphone dans ce message » sans multiplier les entrées du vocabulaire. Cette technique protège aussi les données personnelles : un corpus où les numéros sont remplacés par <tel> peut être partagé avec moins de risques.;à valider
+2;CH2-P016;13;1.4;"1.4 Suppression des mots vides (Stop Words)
+1.4.1 Définition
+Les mots vides (stop words) sont des mots très fréquents qui portent peu d’information sur
+le thème d’un texte : déterminants (le, la, les, un), prépositions (de, à, dans), pronoms (je, il),
+conjonctions (et, ou), auxiliaires (être, avoir).
+1.4.2 Justification : la loi de Zipf
+Si l’on classe les mots d’un corpus par fréquence décroissante, la fréquence f du mot de rang r
+suit approximativement la loi de Zipf :
+f(r) ≈C
+rs ,
+s ≈1.
+Le 2e mot est environ deux fois moins fréquent que le 1er, le 10e dix fois moins. Les premiers
+rangs sont presque toujours occupés par des mots grammaticaux. Ainsi, une poignée de mots
+vides représente une part importante de tous les tokens : les retirer réduit fortement la longueur
+des documents, et donc le coût de calcul, pour les méthodes à comptage.
+Exemple
+Dans un corpus où le mot le plus fréquent (« de ») apparaît 60 000 fois, la loi de Zipf avec
+s = 1 prédit environ 60 000/2 = 30 000 occurrences pour le 2e mot et 60 000/10 = 6 000
+pour le 10e. À l’autre extrémité, une grande partie des types du vocabulaire, souvent près
+de la moitié, n’apparaissent qu’une seule fois (on les appelle hapax).";CH2-Q016;Selon la loi de Zipf avec s = 1, combien d’occurrences prédit-on pour le 2e et le 10e mot si le mot le plus fréquent apparaît 60 000 fois ?;calcul;moyenne;répondable;CH2-R016;La loi de Zipf s’écrit f(r) ≈ C / r^s avec s ≈ 1. Avec s = 1, on prédit environ 60 000 / 2 = 30 000 occurrences pour le 2e mot et 60 000 / 10 = 6 000 pour le 10e.;à valider
+2;CH2-P017;14;1.4.4;"Les listes standard contiennent des mots indispensables pour certaines tâches. Dans la liste française de NLTK figurent « ne », « pas », « qui », « que » ; celle de spaCy contient en plus « très », « plus », « sans », « où ». Conséquences : • analyse de sentiments : « le réseau ne fonctionne pas » devient « réseau fonctionne », soit l’inverse du sens ; • questions-réponses : « où », « qui », « quand » indiquent le type de réponse attendu ; • intensité : « très lent » et « lent » ne sont plus distingués. Règle pratique : toujours inspecter la liste utilisée, en retirer les négations et les mots utiles à la tâche, et ne pas supprimer les mots vides pour les modèles neuronaux.";CH2-Q017;Pourquoi supprimer les mots vides d’une liste standard peut-il être dangereux en analyse de sentiments ? Donnez un exemple.;explication;moyenne;répondable;CH2-R017;Les listes standard (NLTK, spaCy) contiennent des mots indispensables pour certaines tâches, comme « ne », « pas », « très », « sans ». Ainsi « le réseau ne fonctionne pas » devient « réseau fonctionne », soit l’inverse du sens. Règle pratique : inspecter la liste utilisée, en retirer les négations et les mots utiles à la tâche, et ne pas supprimer les mots vides pour les modèles neuronaux.;à valider
+2;CH2-P018;14;1.5.1;Un même mot apparaît sous de nombreuses formes : « connexion, connexions », « lent, lente, lents, lentes », « fonctionne, fonctionnait, fonctionneront ». Pour un modèle à comptage, ce sont autant de dimensions distinctes. • La racinisation (stemming) tronque les mots par des règles de suppression de suffixes. Le résultat, la racine, n’est pas forcément un mot existant (« fonctionne » → « fonction »). • La lemmatisation ramène chaque mot à sa forme de dictionnaire, le lemme : l’infinitif pour un verbe, le masculin singulier pour un adjectif, le singulier pour un nom (« étaient » → « être », « lentes » → « lent »). Elle utilise un dictionnaire et la catégorie grammaticale du mot. 14;CH2-Q018;Quelle est la différence entre la racinisation (stemming) et la lemmatisation ?;comparaison;moyenne;répondable;CH2-R018;"La racinisation tronque les mots par des règles de suppression de suffixes ; la racine obtenue n’est pas forcément un mot existant (« fonctionne » → « fonction »). La lemmatisation ramène chaque mot à sa forme de dictionnaire, le lemme (infinitif pour un verbe, masculin singulier pour un adjectif, singulier pour un nom : « étaient » → « être », « lentes » → « lent »), en utilisant un dictionnaire et la catégorie grammaticale du mot.";à valider
+2;CH2-P019;15;1.5.3;"1.5.3 Erreurs typiques • Sur-racinisation (overstemming) : des mots de sens différents reçoivent la même racine. « université » → « univers » se confond avec le mot « univers » ; « fonctionne » (verbe) se confond avec le nom « fonction ». • Sous-racinisation (understemming) : des formes d’un même mot reçoivent des racines différentes. « connexion » → « connexion » mais « connexions » → « connex » : le singulier et le pluriel ne se retrouvent pas ! On peut mesurer l’effet global par le taux de réduction du vocabulaire : |Vaprès | ρ=1−                .";CH2-Q019;Qu’est-ce que la sur-racinisation et la sous-racinisation ? Donnez un exemple de chacune.;définition;moyenne;répondable;CH2-R019;La sur-racinisation (overstemming) donne la même racine à des mots de sens différents : « université » → « univers » se confond avec « univers », et « fonctionne » (verbe) avec le nom « fonction ». La sous-racinisation (understemming) donne des racines différentes à des formes d’un même mot : « connexion » → « connexion » mais « connexions » → « connex », donc singulier et pluriel ne se retrouvent pas.;à valider
+2;CH2-P020;16;1.6;L’étiquetage grammatical (Part-Of-Speech tagging) associe à chaque token sa catégorie gram- maticale. Le jeu d’étiquettes le plus utilisé aujourd’hui est celui des Universal Dependencies (UD), commun à plus de cent langues : Étiquette   Catégorie        Étiquette   Catégorie NOUN        nom commun       PROPN       nom propre VERB        verbe            AUX         auxiliaire (être, avoir) ADJ         adjectif         ADV         adverbe DET         déterminant      PRON        pronom ADP         préposition      CCONJ       conjonction de coordination NUM         nombre           PUNCT       ponctuation;CH2-Q020;Qu’est-ce que l’étiquetage grammatical (POS tagging) et quel jeu d’étiquettes est le plus utilisé aujourd’hui ?;définition;facile;répondable;CH2-R020;L’étiquetage grammatical associe à chaque token sa catégorie grammaticale. Le jeu d’étiquettes le plus utilisé est celui des Universal Dependencies (UD), commun à plus de cent langues (NOUN, PROPN, VERB, AUX, ADJ, ADV, DET, PRON, ADP, CCONJ, NUM, PUNCT).;à valider
+2;CH2-P021;17;1.6.3;"1.6.3 Modélisation probabiliste : le modèle de Markov caché
+Par la formule de Bayes, P(t1:n | w1:n) = P(w1:n | t1:n) P(t1:n)
+P(w1:n)
+. Le dénominateur ne dépend pas
+des étiquettes, donc
+ˆt1:n = arg max
+t1:n P(w1:n | t1:n) P(t1:n).
+Le modèle de Markov caché (HMM) fait deux hypothèses simplificatrices :
+1. chaque mot ne dépend que de sa propre étiquette : P(w1:n | t1:n) ≈∏︁
+i P(wi | ti) (probabi-
+lités d’émission) ;
+2. chaque étiquette ne dépend que de la précédente (hypothèse de Markov, comme les
+bigrammes du chapitre 1) : P(t1:n) ≈∏︁
+i P(ti | ti−1), avec t0 = <s> (probabilités de
+transition).
+D’où
+ˆt1:n = arg max
+t1:n
+n
+∏︂
+i=1
+P(wi | ti) P(ti | ti−1)
+Ces probabilités s’estiment par comptage sur un corpus annoté, par exemple ˆP(NOUN | DET) =
+c(DET, NOUN)/c(DET).
+Exemple
+Valeurs fictives, pour la phrase « la ferme ».
+Transitions : P(DET | <s>) = 0,4, P(PRON | <s>) = 0,3, P(NOUN | DET) = 0,8,
+P(VERB | PRON) = 0,6.
+Émissions : P(la | DET) = 0,2, P(la | PRON) = 0,1, P(ferme | NOUN) = 0,001, P(ferme |
+VERB) = 0,002.
+Séquence DET NOUN : 0,4 × 0,2 × 0,8 × 0,001 = 6,4 × 10−5.
+Séquence PRON VERB : 0,3 × 0,1 × 0,6 × 0,002 = 3,6 × 10−5.
+Le modèle choisit DET NOUN (« la ferme » = un bâtiment agricole). Sans contexte, c’est
+la lecture la plus probable ; l’exercice 5 montre comment le pronom « il » placé devant
+inverse la décision.
+Le nombre de séquences possibles croît exponentiellement (Kn pour K étiquettes et n mots).
+L’algorithme de Viterbi, fondé sur la programmation dynamique, trouve la meilleure séquence
+en O(nK2) opérations sans les énumérer toutes. Les étiqueteurs modernes utilisent des réseaux
+de neurones, mais le problème posé est le même. On les évalue par l’exactitude par token :
+proportion de tokens correctement étiquetés (plus de 97 % pour le français avec les bons modèles,
+sur des textes proches de ceux d’entraînement).";CH2-Q021;Dans l’exemple « la ferme », quelle séquence d’étiquettes le modèle de Markov caché (HMM) choisit-il et avec quelles probabilités ?;calcul;difficile;répondable;CH2-R021;Séquence DET NOUN : 0,4 × 0,2 × 0,8 × 0,001 = 6,4 × 10⁻⁵. Séquence PRON VERB : 0,3 × 0,1 × 0,6 × 0,002 = 3,6 × 10⁻⁵. Le modèle choisit DET NOUN (« la ferme » = un bâtiment agricole), lecture la plus probable sans contexte.;à valider
+2;CH2-P022;18;1.7.1;La reconnaissance d’entités nommées (Named Entity Recognition) repère dans un texte les expressions désignant des objets précis et les classe par type : Type       Signification   Exemples PER        personne        Awa Ouédraogo, M. Sawadogo LOC        lieu            Ouagadougou, Bobo-Dioulasso, Kaya ORG        organisation    Orange, Université Joseph Ki-Zerbo DATE       date, durée     15 mars 2025, depuis deux jours MONEY      montant         25 000 FCFA Une entité peut s’étendre sur plusieurs tokens : la tâche consiste à trouver à la fois ses frontières et son type.;CH2-Q022;Qu’est-ce que la reconnaissance d’entités nommées (NER) et quels types d’entités sont présentés ?;définition;facile;répondable;CH2-R022;La NER repère dans un texte les expressions désignant des objets précis et les classe par type : PER (personne), LOC (lieu), ORG (organisation), DATE (date, durée) et MONEY (montant). Une entité pouvant s’étendre sur plusieurs tokens, la tâche consiste à trouver à la fois ses frontières et son type.;à valider
+2;CH2-P023;18;1.7.2;On ramène la NER à un étiquetage de séquence, comme le POS tagging, avec le format BIO : B-X marque le premier token d’une entité de type X, I-X les tokens suivants, O les tokens hors entité. Awa        Ouédraogo   travaille   chez    Orange   à   Bobo-Dioulasso B-PER      I-PER       O           O       B-ORG    O   B-LOC depuis     mars        2024        . O          B-DATE      I-DATE      O Le B est nécessaire pour séparer deux entités consécutives de même type.;CH2-Q023;Dans le format BIO, que signifient B-X, I-X et O, et pourquoi le B est-il nécessaire ?;définition;moyenne;répondable;CH2-R023;B-X marque le premier token d’une entité de type X, I-X les tokens suivants de cette entité, et O les tokens hors entité. Le B est nécessaire pour séparer deux entités consécutives de même type.;à valider
+2;CH2-P024;19;1.7.4;On évalue la NER au niveau des entités : une entité prédite est correcte seulement si ses frontières et son type sont exacts. On calcule ensuite précision, rappel et F1 (chapitre 1) : #entités correctes            #entités correctes P=                      ,    R=                         . #entités prédites            #entités de référence Prédire « Awa » seul au lieu de « Awa Ouédraogo » compte comme une erreur.;CH2-Q024;Comment évalue-t-on la NER, et pourquoi prédire « Awa » seul au lieu de « Awa Ouédraogo » est-il une erreur ?;explication;moyenne;répondable;CH2-R024;La NER s’évalue au niveau des entités : une entité prédite est correcte seulement si ses frontières et son type sont exacts. On calcule précision P = #entités correctes / #entités prédites, rappel R = #entités correctes / #entités de référence, puis F1. Prédire « Awa » seul compte comme une erreur car les frontières ne sont pas exactes.;à valider
+2;CH2-P025;21;1.8.3;Découpage par espaces   Pipeline pretraiter |Vtrain |                           39                     27 Tokens de test                      16                     14 Tokens hors vocabulaire             12                      7 Taux OOV                           75 %                   50 % Le pipeline réduit le vocabulaire et le taux OOV. Mais parmi les tokens encore inconnus figure « connex » (issu de « connexions »), alors que « connexion » est présent à l’entraînement : la sous-racinisation de Snowball a empêché le rapprochement. 2. Évaluation extrinsèque. La seule évaluation qui compte vraiment est la performance de la tâche finale. On entraîne le même classifieur avec plusieurs variantes de prétraitement (sans racinisation, avec racinisation, avec lemmatisation, avec ou sans mots vides) et on compare les;CH2-Q025;Quels sont les taux OOV avec le découpage par espaces et avec le pipeline, et pourquoi le token « connex » reste-t-il inconnu ?;factuelle;difficile;répondable;CH2-R025;Le taux OOV est de 75 % avec le découpage par espaces (12 tokens inconnus sur 16) et de 50 % avec le pipeline (7 sur 14), tandis que |Vtrain| passe de 39 à 27. « connex » (issu de « connexions ») reste inconnu alors que « connexion » est présent à l’entraînement : la sous-racinisation de Snowball a empêché le rapprochement.;à valider
