@@ -1,0 +1,98 @@
+
+[
+    {
+        "question": "Qu'est-ce que le langage naturel ?",
+        "passage_ids_pertinents": ["CH1-P001"],
+        "repondabilite": "repondable"
+    },
+    {
+        "question": "Quelles langues les êtres humains utilisent-ils pour communiquer ?",
+        "passage_ids_pertinents": ["CH1-P001"],
+        "repondabilite": "repondable"
+    },
+    {
+        "question": "Comment les humains expriment-ils leurs pensées et transmettent-ils des informations ?",
+        "passage_ids_pertinents": ["CH1-P001"],
+        "repondabilite": "repondable"
+    },
+    {
+        "question": "Que signifie TALN et quel est son équivalent anglais ?",
+        "passage_ids_pertinents": ["CH1-P002"],
+        "repondabilite": "repondable"
+    },
+    {
+        "question": "Quel est l'objectif du traitement automatique du langage naturel ?",
+        "passage_ids_pertinents": ["CH1-P002"],
+        "repondabilite": "repondable"
+    },
+    {
+        "question": "Qu'est-ce qu'un token en traitement automatique du langage ?",
+        "passage_ids_pertinents": ["CH1-P004"],
+        "repondabilite": "repondable"
+    },
+    {
+        "question": "Quelle différence existe-t-il entre NLP, NLU et NLG ?",
+        "passage_ids_pertinents": ["CH1-P016"],
+        "repondabilite": "repondable"
+    },
+    {
+        "question": "Quelles sont les principales difficultés rencontrées lors du traitement du langage humain ?",
+        "passage_ids_pertinents": ["CH1-P018"],
+        "repondabilite": "repondable"
+    },
+    {
+        "question": "Pourquoi l'ambiguïté et la coréférence compliquent-elles la compréhension d'un texte ?",
+        "passage_ids_pertinents": ["CH1-P018"],
+        "repondabilite": "repondable"
+    },
+    {
+        "question": "Qu'est-ce que le code-switching dans les langues ?",
+        "passage_ids_pertinents": ["CH1-P019"],
+        "repondabilite": "repondable"
+    },
+    {
+        "question": "Pourquoi les langues nationales burkinabè posent-elles des défis aux systèmes NLP ?",
+        "passage_ids_pertinents": ["CH1-P019"],
+        "repondabilite": "repondable"
+    },
+    {
+        "question": "Pourquoi effectuer un prétraitement des textes avant une analyse de sentiment ?",
+        "passage_ids_pertinents": ["CH2-P002"],
+        "repondabilite": "repondable"
+    },
+    {
+        "question": "Comment découper automatiquement un texte en phrases ?",
+        "passage_ids_pertinents": ["CH2-P008"],
+        "repondabilite": "repondable"
+    },
+    {
+        "question": "À quoi sert la conversion des lettres en minuscules dans le prétraitement ?",
+        "passage_ids_pertinents": ["CH2-P013"],
+        "repondabilite": "repondable"
+    },
+    {
+        "question": "Pourquoi faut-il normaliser les caractères Unicode ?",
+        "passage_ids_pertinents": ["CH2-P014"],
+        "repondabilite": "repondable"
+    },
+    {
+        "question": "Quelle est la différence entre la racinisation et la lemmatisation ?",
+        "passage_ids_pertinents": ["CH2-P018"],
+        "repondabilite": "repondable"
+    },
+    {
+        "question": "À quoi sert le format BIO dans la reconnaissance d'entités nommées ?",
+        "passage_ids_pertinents": ["CH2-P023"],
+        "repondabilite": "repondable"
+    },
+    {
+        "question": "Comment remplacer une roue de voiture ?",
+        "passage_ids_pertinents": [],
+        "repondabilite": "non_repondable"
+    },
+    {
+        "question": "Quelle est la recette traditionnelle du gâteau au chocolat ?",
+        "passage_ids_pertinents": [],
+        "repondabilite": "non_repondable"
+    }
+]

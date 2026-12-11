@@ -1,0 +1,135 @@
+{
+    "TF-IDF": {
+        "name": "TF-IDF",
+        "metrics": {
+            "nombre_questions": 3,
+            "recall@1": 0.6666666666666666,
+            "recall@3": 0.6666666666666666,
+            "recall@5": 1.0,
+            "mrr@5": 0.75
+        },
+        "latence_mediane_ms": 3.5348001401871443,
+        "nombre_questions_non_repondables": 0,
+        "erreurs": [],
+        "details": [
+            {
+                "question": "Qu'est-ce que le langage naturel ?",
+                "repondabilite": "repondable",
+                "passage_ids_pertinents": [
+                    "CH1-P001"
+                ],
+                "retrieved_ids": [
+                    "CH1-P001",
+                    "CH1-P002",
+                    "CH1-P024",
+                    "CH1-P016",
+                    "CH2-P016"
+                ]
+            },
+            {
+                "question": "Quelles langues les êtres humains utilisent-ils pour communiquer ?",
+                "repondabilite": "repondable",
+                "passage_ids_pertinents": [
+                    "CH1-P001"
+                ],
+                "retrieved_ids": [
+                    "CH1-P001",
+                    "CH1-P019",
+                    "CH2-P003",
+                    "CH1-P015",
+                    "CH2-P014"
+                ]
+            },
+            {
+                "question": "Que signifie TALN et quel est son équivalent anglais ?",
+                "repondabilite": "repondable",
+                "passage_ids_pertinents": [
+                    "CH1-P002"
+                ],
+                "retrieved_ids": [
+                    "CH1-P016",
+                    "CH2-P024",
+                    "CH1-P024",
+                    "CH1-P002",
+                    "CH2-P022"
+                ]
+            }
+        ],
+        "temps_indexation_ms": 109.0046998579055
+    },
+    "SemanticRetriever": {
+        "name": "SemanticRetriever",
+        "metrics": {
+            "nombre_questions": 3,
+            "recall@1": 0.3333333333333333,
+            "recall@3": 0.6666666666666666,
+            "recall@5": 0.6666666666666666,
+            "mrr@5": 0.4444444444444444
+        },
+        "latence_mediane_ms": 65.0297999382019,
+        "nombre_questions_non_repondables": 0,
+        "erreurs": [
+            {
+                "question": "Que signifie TALN et quel est son équivalent anglais ?",
+                "passages_attendus": [
+                    "CH1-P002"
+                ],
+                "passages_retrouves": [
+                    "CH2-P018",
+                    "CH1-P018",
+                    "CH1-P019",
+                    "CH1-P004",
+                    "CH2-P008"
+                ],
+                "passages_manquants": [
+                    "CH1-P002"
+                ]
+            }
+        ],
+        "details": [
+            {
+                "question": "Qu'est-ce que le langage naturel ?",
+                "repondabilite": "repondable",
+                "passage_ids_pertinents": [
+                    "CH1-P001"
+                ],
+                "retrieved_ids": [
+                    "CH1-P001",
+                    "CH1-P016",
+                    "CH1-P002",
+                    "CH1-P019",
+                    "CH1-P018"
+                ]
+            },
+            {
+                "question": "Quelles langues les êtres humains utilisent-ils pour communiquer ?",
+                "repondabilite": "repondable",
+                "passage_ids_pertinents": [
+                    "CH1-P001"
+                ],
+                "retrieved_ids": [
+                    "CH1-P018",
+                    "CH1-P019",
+                    "CH1-P001",
+                    "CH1-P002",
+                    "CH2-P014"
+                ]
+            },
+            {
+                "question": "Que signifie TALN et quel est son équivalent anglais ?",
+                "repondabilite": "repondable",
+                "passage_ids_pertinents": [
+                    "CH1-P002"
+                ],
+                "retrieved_ids": [
+                    "CH2-P018",
+                    "CH1-P018",
+                    "CH1-P019",
+                    "CH1-P004",
+                    "CH2-P008"
+                ]
+            }
+        ],
+        "temps_indexation_ms": 5960.926899919286
+    }
+}
