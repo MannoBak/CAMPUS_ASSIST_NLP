@@ -165,7 +165,10 @@ def import_data(valid):
 
         # Importation des questions
         for row in valid:
-
+            statut_val = (
+                row.get("statut", "").strip()
+                or row.get("status", "").strip()
+            )
             con.execute(
                 """
                 INSERT INTO questions (
@@ -189,18 +192,15 @@ def import_data(valid):
                     repondabilite = excluded.repondabilite,
                     statut = excluded.statut
                 """,
-                tuple(
-                    row.get(k, "")
-                    for k in [
-                        "question_id",
-                        "question",
-                        "reponse_reference",
-                        "passage_id",
-                        "type",
-                        "difficulte",
-                        "repondabilite",
-                        "statut"
-                    ]
+                (
+                    row.get("question_id", ""),
+                    row.get("question", ""),
+                    row.get("reponse_reference", ""),
+                    row.get("passage_id", ""),
+                    row.get("type", ""),
+                    row.get("difficulte", ""),
+                    row.get("repondabilite", ""),
+                    statut_val,
                 )
             )
 

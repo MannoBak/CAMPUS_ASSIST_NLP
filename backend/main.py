@@ -1,11 +1,20 @@
+from contextlib import asynccontextmanager
 from fastapi import FastAPI, HTTPException, Query
 from backend.database import connect, initialize
 
-app = FastAPI(title="Campus Assist NLP", version="1.0")
 
-@app.on_event("startup")
-def startup():
+@asynccontextmanager
+async def lifespan(_app: FastAPI):
+    """Initialise la base SQLite au démarrage de l'application."""
     initialize()
+    yield
+
+
+app = FastAPI(
+    title="Campus Assist NLP",
+    version="1.0",
+    lifespan=lifespan,
+)
 
 @app.get("/health")
 def health_check():
