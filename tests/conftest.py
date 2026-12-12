@@ -10,6 +10,7 @@ import pytest
 from fastapi.testclient import TestClient
 
 import backend.database as database
+import backend.main as main_module
 from backend.main import app
 
 
@@ -26,8 +27,9 @@ def client(tmp_path, monkeypatch):
     # 1. Définir le chemin de la base temporaire
     test_db_path = tmp_path / "campus_assist_test.db"
 
-    # 2. Rediriger la base de données de l'application
+    # 2. Rediriger la base de données de l'application et vider le cache moteur
     monkeypatch.setattr(database, "DB", test_db_path)
+    main_module._ENGINE_CACHE.clear()
 
     # 3. Démarrer l'application et fournir le client HTTP
     with TestClient(app) as test_client:
