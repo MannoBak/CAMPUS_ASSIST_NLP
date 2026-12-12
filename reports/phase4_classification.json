@@ -1,0 +1,2075 @@
+{
+  "metadata": {
+    "timestamp_utc": "2026-12-12T20:55:44.315167+00:00",
+    "git_commit": "01bb191",
+    "python_version": "3.12.3",
+    "os": "Windows-10-10.0.19045-SP0",
+    "cpu_count": 4,
+    "device": "cpu",
+    "torch_version": "2.15.0+cpu",
+    "csv_sha256": "bc2376f12b8ea879b77043c3f0af415650d662a4759a898877e1556acd958626",
+    "seed": 42
+  },
+  "target_col": "type_grouped",
+  "labels": [
+    "calcul",
+    "comparaison",
+    "definition",
+    "exemple_application",
+    "explication",
+    "factuelle"
+  ],
+  "type_mapping": {
+    "definition": "definition",
+    "explication": "explication",
+    "cause et solution": "explication",
+    "factuelle": "factuelle",
+    "fait": "factuelle",
+    "enumeration": "factuelle",
+    "calcul": "calcul",
+    "comparaison": "comparaison",
+    "exemple": "exemple_application",
+    "application": "exemple_application",
+    "procedure": "exemple_application"
+  },
+  "grouped_by_passage_id": {
+    "MultinomialNB": {
+      "best_params_from_val": {
+        "alpha": 0.1
+      },
+      "val_metrics": {
+        "accuracy": 0.5,
+        "precision_macro": 0.375,
+        "recall_macro": 0.3889,
+        "f1_macro": 0.3762,
+        "f1_weighted": 0.4771,
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            3,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        ],
+        "report_per_class": {
+          "calcul": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 1.0
+          },
+          "comparaison": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 1.0
+          },
+          "definition": {
+            "precision": 0.75,
+            "recall": 1.0,
+            "f1-score": 0.8571428571428571,
+            "support": 3.0
+          },
+          "exemple_application": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 1.0
+          },
+          "explication": {
+            "precision": 0.5,
+            "recall": 0.3333333333333333,
+            "f1-score": 0.4,
+            "support": 3.0
+          },
+          "factuelle": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 1.0
+          },
+          "accuracy": 0.5,
+          "macro avg": {
+            "precision": 0.375,
+            "recall": 0.3888888888888889,
+            "f1-score": 0.3761904761904762,
+            "support": 10.0
+          },
+          "weighted avg": {
+            "precision": 0.475,
+            "recall": 0.5,
+            "f1-score": 0.47714285714285715,
+            "support": 10.0
+          }
+        }
+      },
+      "test_metrics": {
+        "accuracy": 0.9,
+        "precision_macro": 0.7778,
+        "recall_macro": 0.8333,
+        "f1_macro": 0.8,
+        "f1_weighted": 0.86,
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            3,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        ],
+        "report_per_class": {
+          "calcul": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 1.0
+          },
+          "comparaison": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 1.0
+          },
+          "definition": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 3.0
+          },
+          "exemple_application": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 1.0
+          },
+          "explication": {
+            "precision": 0.6666666666666666,
+            "recall": 1.0,
+            "f1-score": 0.8,
+            "support": 2.0
+          },
+          "factuelle": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 2.0
+          },
+          "accuracy": 0.9,
+          "macro avg": {
+            "precision": 0.7777777777777777,
+            "recall": 0.8333333333333334,
+            "f1-score": 0.7999999999999999,
+            "support": 10.0
+          },
+          "weighted avg": {
+            "precision": 0.8333333333333333,
+            "recall": 0.9,
+            "f1-score": 0.86,
+            "support": 10.0
+          }
+        }
+      },
+      "test_errors": [
+        {
+          "question_id": "CH2-Q012",
+          "question": "Comment BPE représente-t-il le mot nouveau « lentement », et pourquoi plus aucun mot n’est-il « hors vocabulaire » ?",
+          "true_label": "calcul",
+          "pred_label": "explication"
+        }
+      ]
+    },
+    "LogisticRegression": {
+      "best_params_from_val": {
+        "C": 0.5
+      },
+      "val_metrics": {
+        "accuracy": 0.5,
+        "precision_macro": 0.375,
+        "recall_macro": 0.3889,
+        "f1_macro": 0.3762,
+        "f1_weighted": 0.4771,
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            3,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        ],
+        "report_per_class": {
+          "calcul": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 1.0
+          },
+          "comparaison": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 1.0
+          },
+          "definition": {
+            "precision": 0.75,
+            "recall": 1.0,
+            "f1-score": 0.8571428571428571,
+            "support": 3.0
+          },
+          "exemple_application": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 1.0
+          },
+          "explication": {
+            "precision": 0.5,
+            "recall": 0.3333333333333333,
+            "f1-score": 0.4,
+            "support": 3.0
+          },
+          "factuelle": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 1.0
+          },
+          "accuracy": 0.5,
+          "macro avg": {
+            "precision": 0.375,
+            "recall": 0.3888888888888889,
+            "f1-score": 0.3761904761904762,
+            "support": 10.0
+          },
+          "weighted avg": {
+            "precision": 0.475,
+            "recall": 0.5,
+            "f1-score": 0.47714285714285715,
+            "support": 10.0
+          }
+        }
+      },
+      "test_metrics": {
+        "accuracy": 0.8,
+        "precision_macro": 0.6944,
+        "recall_macro": 0.75,
+        "f1_macro": 0.6889,
+        "f1_weighted": 0.76,
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            3,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            1
+          ]
+        ],
+        "report_per_class": {
+          "calcul": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 1.0
+          },
+          "comparaison": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 1.0
+          },
+          "definition": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 3.0
+          },
+          "exemple_application": {
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1-score": 0.6666666666666666,
+            "support": 1.0
+          },
+          "explication": {
+            "precision": 0.6666666666666666,
+            "recall": 1.0,
+            "f1-score": 0.8,
+            "support": 2.0
+          },
+          "factuelle": {
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1-score": 0.6666666666666666,
+            "support": 2.0
+          },
+          "accuracy": 0.8,
+          "macro avg": {
+            "precision": 0.6944444444444443,
+            "recall": 0.75,
+            "f1-score": 0.688888888888889,
+            "support": 10.0
+          },
+          "weighted avg": {
+            "precision": 0.7833333333333333,
+            "recall": 0.8,
+            "f1-score": 0.76,
+            "support": 10.0
+          }
+        }
+      },
+      "test_errors": [
+        {
+          "question_id": "CH1-Q017",
+          "question": "Quels sont les défauts de la première fonction classifier_message, fondée sur des règles ?",
+          "true_label": "factuelle",
+          "pred_label": "exemple_application"
+        },
+        {
+          "question_id": "CH2-Q012",
+          "question": "Comment BPE représente-t-il le mot nouveau « lentement », et pourquoi plus aucun mot n’est-il « hors vocabulaire » ?",
+          "true_label": "calcul",
+          "pred_label": "explication"
+        }
+      ]
+    },
+    "LinearSVC": {
+      "best_params_from_val": {
+        "C": 0.25
+      },
+      "val_metrics": {
+        "accuracy": 0.5,
+        "precision_macro": 0.375,
+        "recall_macro": 0.3889,
+        "f1_macro": 0.3762,
+        "f1_weighted": 0.4771,
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            3,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        ],
+        "report_per_class": {
+          "calcul": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 1.0
+          },
+          "comparaison": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 1.0
+          },
+          "definition": {
+            "precision": 0.75,
+            "recall": 1.0,
+            "f1-score": 0.8571428571428571,
+            "support": 3.0
+          },
+          "exemple_application": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 1.0
+          },
+          "explication": {
+            "precision": 0.5,
+            "recall": 0.3333333333333333,
+            "f1-score": 0.4,
+            "support": 3.0
+          },
+          "factuelle": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 1.0
+          },
+          "accuracy": 0.5,
+          "macro avg": {
+            "precision": 0.375,
+            "recall": 0.3888888888888889,
+            "f1-score": 0.3761904761904762,
+            "support": 10.0
+          },
+          "weighted avg": {
+            "precision": 0.475,
+            "recall": 0.5,
+            "f1-score": 0.47714285714285715,
+            "support": 10.0
+          }
+        }
+      },
+      "test_metrics": {
+        "accuracy": 0.9,
+        "precision_macro": 0.7778,
+        "recall_macro": 0.8333,
+        "f1_macro": 0.8,
+        "f1_weighted": 0.86,
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            3,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        ],
+        "report_per_class": {
+          "calcul": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 1.0
+          },
+          "comparaison": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 1.0
+          },
+          "definition": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 3.0
+          },
+          "exemple_application": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 1.0
+          },
+          "explication": {
+            "precision": 0.6666666666666666,
+            "recall": 1.0,
+            "f1-score": 0.8,
+            "support": 2.0
+          },
+          "factuelle": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 2.0
+          },
+          "accuracy": 0.9,
+          "macro avg": {
+            "precision": 0.7777777777777777,
+            "recall": 0.8333333333333334,
+            "f1-score": 0.7999999999999999,
+            "support": 10.0
+          },
+          "weighted avg": {
+            "precision": 0.8333333333333333,
+            "recall": 0.9,
+            "f1-score": 0.86,
+            "support": 10.0
+          }
+        }
+      },
+      "test_errors": [
+        {
+          "question_id": "CH2-Q012",
+          "question": "Comment BPE représente-t-il le mot nouveau « lentement », et pourquoi plus aucun mot n’est-il « hors vocabulaire » ?",
+          "true_label": "calcul",
+          "pred_label": "explication"
+        }
+      ]
+    },
+    "MLPClassifier": {
+      "best_params_from_val": {
+        "hidden_layer_sizes": [
+          32
+        ],
+        "alpha": 0.001
+      },
+      "val_metrics": {
+        "accuracy": 0.5,
+        "precision_macro": 0.375,
+        "recall_macro": 0.3889,
+        "f1_macro": 0.3762,
+        "f1_weighted": 0.4771,
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            3,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        ],
+        "report_per_class": {
+          "calcul": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 1.0
+          },
+          "comparaison": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 1.0
+          },
+          "definition": {
+            "precision": 0.75,
+            "recall": 1.0,
+            "f1-score": 0.8571428571428571,
+            "support": 3.0
+          },
+          "exemple_application": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 1.0
+          },
+          "explication": {
+            "precision": 0.5,
+            "recall": 0.3333333333333333,
+            "f1-score": 0.4,
+            "support": 3.0
+          },
+          "factuelle": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 1.0
+          },
+          "accuracy": 0.5,
+          "macro avg": {
+            "precision": 0.375,
+            "recall": 0.3888888888888889,
+            "f1-score": 0.3761904761904762,
+            "support": 10.0
+          },
+          "weighted avg": {
+            "precision": 0.475,
+            "recall": 0.5,
+            "f1-score": 0.47714285714285715,
+            "support": 10.0
+          }
+        }
+      },
+      "test_metrics": {
+        "accuracy": 0.8,
+        "precision_macro": 0.7667,
+        "recall_macro": 0.75,
+        "f1_macro": 0.7361,
+        "f1_weighted": 0.7583,
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            3,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            1
+          ]
+        ],
+        "report_per_class": {
+          "calcul": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 1.0
+          },
+          "comparaison": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 1.0
+          },
+          "definition": {
+            "precision": 0.6,
+            "recall": 1.0,
+            "f1-score": 0.75,
+            "support": 3.0
+          },
+          "exemple_application": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 1.0
+          },
+          "explication": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 2.0
+          },
+          "factuelle": {
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1-score": 0.6666666666666666,
+            "support": 2.0
+          },
+          "accuracy": 0.8,
+          "macro avg": {
+            "precision": 0.7666666666666666,
+            "recall": 0.75,
+            "f1-score": 0.7361111111111112,
+            "support": 10.0
+          },
+          "weighted avg": {
+            "precision": 0.78,
+            "recall": 0.8,
+            "f1-score": 0.7583333333333333,
+            "support": 10.0
+          }
+        }
+      },
+      "test_errors": [
+        {
+          "question_id": "CH1-Q017",
+          "question": "Quels sont les défauts de la première fonction classifier_message, fondée sur des règles ?",
+          "true_label": "factuelle",
+          "pred_label": "definition"
+        },
+        {
+          "question_id": "CH2-Q012",
+          "question": "Comment BPE représente-t-il le mot nouveau « lentement », et pourquoi plus aucun mot n’est-il « hors vocabulaire » ?",
+          "true_label": "calcul",
+          "pred_label": "definition"
+        }
+      ]
+    }
+  },
+  "stratified": {
+    "MultinomialNB": {
+      "best_params_from_val": {
+        "alpha": 0.1
+      },
+      "val_metrics": {
+        "accuracy": 0.5,
+        "precision_macro": 0.3333,
+        "recall_macro": 0.4167,
+        "f1_macro": 0.3667,
+        "f1_weighted": 0.425,
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ]
+        ],
+        "report_per_class": {
+          "calcul": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 1.0
+          },
+          "comparaison": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 1.0
+          },
+          "definition": {
+            "precision": 0.3333333333333333,
+            "recall": 0.5,
+            "f1-score": 0.4,
+            "support": 2.0
+          },
+          "exemple_application": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 1.0
+          },
+          "explication": {
+            "precision": 0.6666666666666666,
+            "recall": 1.0,
+            "f1-score": 0.8,
+            "support": 2.0
+          },
+          "factuelle": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 1.0
+          },
+          "accuracy": 0.5,
+          "macro avg": {
+            "precision": 0.3333333333333333,
+            "recall": 0.4166666666666667,
+            "f1-score": 0.3666666666666667,
+            "support": 8.0
+          },
+          "weighted avg": {
+            "precision": 0.375,
+            "recall": 0.5,
+            "f1-score": 0.42500000000000004,
+            "support": 8.0
+          }
+        }
+      },
+      "test_metrics": {
+        "accuracy": 0.5,
+        "precision_macro": 0.3333,
+        "recall_macro": 0.4167,
+        "f1_macro": 0.3611,
+        "f1_weighted": 0.4,
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            3,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ]
+        ],
+        "report_per_class": {
+          "calcul": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 1.0
+          },
+          "comparaison": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 1.0
+          },
+          "definition": {
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1-score": 0.6666666666666666,
+            "support": 3.0
+          },
+          "exemple_application": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 1.0
+          },
+          "explication": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 2.0
+          },
+          "factuelle": {
+            "precision": 0.5,
+            "recall": 0.5,
+            "f1-score": 0.5,
+            "support": 2.0
+          },
+          "accuracy": 0.5,
+          "macro avg": {
+            "precision": 0.3333333333333333,
+            "recall": 0.4166666666666667,
+            "f1-score": 0.3611111111111111,
+            "support": 10.0
+          },
+          "weighted avg": {
+            "precision": 0.35,
+            "recall": 0.5,
+            "f1-score": 0.4,
+            "support": 10.0
+          }
+        }
+      },
+      "test_errors": [
+        {
+          "question_id": "CH2-Q021",
+          "question": "Dans l’exemple « la ferme », quelle séquence d’étiquettes le modèle de Markov caché (HMM) choisit-il et avec quelles probabilités ?",
+          "true_label": "calcul",
+          "pred_label": "definition"
+        },
+        {
+          "question_id": "CH2-Q015",
+          "question": "À quoi servent les jetons génériques (placeholders) comme <url>, <tel> et <num> ?",
+          "true_label": "factuelle",
+          "pred_label": "explication"
+        },
+        {
+          "question_id": "CH2-Q024",
+          "question": "Comment évalue-t-on la NER, et pourquoi prédire « Awa » seul au lieu de « Awa Ouédraogo » est-il une erreur ?",
+          "true_label": "explication",
+          "pred_label": "definition"
+        },
+        {
+          "question_id": "CH2-Q014",
+          "question": "Quel est le piège Unicode lié au caractère « é » et comment l’éviter ?",
+          "true_label": "explication",
+          "pred_label": "definition"
+        },
+        {
+          "question_id": "CH1-Q008",
+          "question": "Quelles sont les trois tâches NLP présentées dans le tableau et quelle sortie produit chacune ?",
+          "true_label": "exemple_application",
+          "pred_label": "factuelle"
+        }
+      ]
+    },
+    "LogisticRegression": {
+      "best_params_from_val": {
+        "C": 1.0
+      },
+      "val_metrics": {
+        "accuracy": 0.5,
+        "precision_macro": 0.3056,
+        "recall_macro": 0.4167,
+        "f1_macro": 0.3444,
+        "f1_weighted": 0.4333,
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ]
+        ],
+        "report_per_class": {
+          "calcul": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 1.0
+          },
+          "comparaison": {
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1-score": 0.6666666666666666,
+            "support": 1.0
+          },
+          "definition": {
+            "precision": 0.3333333333333333,
+            "recall": 0.5,
+            "f1-score": 0.4,
+            "support": 2.0
+          },
+          "exemple_application": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 1.0
+          },
+          "explication": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 2.0
+          },
+          "factuelle": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 1.0
+          },
+          "accuracy": 0.5,
+          "macro avg": {
+            "precision": 0.3055555555555555,
+            "recall": 0.4166666666666667,
+            "f1-score": 0.3444444444444444,
+            "support": 8.0
+          },
+          "weighted avg": {
+            "precision": 0.3958333333333333,
+            "recall": 0.5,
+            "f1-score": 0.43333333333333335,
+            "support": 8.0
+          }
+        }
+      },
+      "test_metrics": {
+        "accuracy": 0.6,
+        "precision_macro": 0.5833,
+        "recall_macro": 0.5833,
+        "f1_macro": 0.5556,
+        "f1_weighted": 0.5333,
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            3,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ]
+        ],
+        "report_per_class": {
+          "calcul": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 1.0
+          },
+          "comparaison": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 1.0
+          },
+          "definition": {
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1-score": 0.6666666666666666,
+            "support": 3.0
+          },
+          "exemple_application": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 1.0
+          },
+          "explication": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 2.0
+          },
+          "factuelle": {
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1-score": 0.6666666666666666,
+            "support": 2.0
+          },
+          "accuracy": 0.6,
+          "macro avg": {
+            "precision": 0.5833333333333334,
+            "recall": 0.5833333333333334,
+            "f1-score": 0.5555555555555555,
+            "support": 10.0
+          },
+          "weighted avg": {
+            "precision": 0.55,
+            "recall": 0.6,
+            "f1-score": 0.5333333333333333,
+            "support": 10.0
+          }
+        }
+      },
+      "test_errors": [
+        {
+          "question_id": "CH2-Q021",
+          "question": "Dans l’exemple « la ferme », quelle séquence d’étiquettes le modèle de Markov caché (HMM) choisit-il et avec quelles probabilités ?",
+          "true_label": "calcul",
+          "pred_label": "definition"
+        },
+        {
+          "question_id": "CH2-Q015",
+          "question": "À quoi servent les jetons génériques (placeholders) comme <url>, <tel> et <num> ?",
+          "true_label": "factuelle",
+          "pred_label": "explication"
+        },
+        {
+          "question_id": "CH2-Q024",
+          "question": "Comment évalue-t-on la NER, et pourquoi prédire « Awa » seul au lieu de « Awa Ouédraogo » est-il une erreur ?",
+          "true_label": "explication",
+          "pred_label": "definition"
+        },
+        {
+          "question_id": "CH2-Q014",
+          "question": "Quel est le piège Unicode lié au caractère « é » et comment l’éviter ?",
+          "true_label": "explication",
+          "pred_label": "definition"
+        }
+      ]
+    },
+    "LinearSVC": {
+      "best_params_from_val": {
+        "C": 0.25
+      },
+      "val_metrics": {
+        "accuracy": 0.5,
+        "precision_macro": 0.3056,
+        "recall_macro": 0.4167,
+        "f1_macro": 0.3444,
+        "f1_weighted": 0.4333,
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ]
+        ],
+        "report_per_class": {
+          "calcul": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 1.0
+          },
+          "comparaison": {
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1-score": 0.6666666666666666,
+            "support": 1.0
+          },
+          "definition": {
+            "precision": 0.3333333333333333,
+            "recall": 0.5,
+            "f1-score": 0.4,
+            "support": 2.0
+          },
+          "exemple_application": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 1.0
+          },
+          "explication": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 2.0
+          },
+          "factuelle": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 1.0
+          },
+          "accuracy": 0.5,
+          "macro avg": {
+            "precision": 0.3055555555555555,
+            "recall": 0.4166666666666667,
+            "f1-score": 0.3444444444444444,
+            "support": 8.0
+          },
+          "weighted avg": {
+            "precision": 0.3958333333333333,
+            "recall": 0.5,
+            "f1-score": 0.43333333333333335,
+            "support": 8.0
+          }
+        }
+      },
+      "test_metrics": {
+        "accuracy": 0.6,
+        "precision_macro": 0.5833,
+        "recall_macro": 0.5833,
+        "f1_macro": 0.5556,
+        "f1_weighted": 0.5333,
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            3,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ]
+        ],
+        "report_per_class": {
+          "calcul": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 1.0
+          },
+          "comparaison": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 1.0
+          },
+          "definition": {
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1-score": 0.6666666666666666,
+            "support": 3.0
+          },
+          "exemple_application": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 1.0
+          },
+          "explication": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 2.0
+          },
+          "factuelle": {
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1-score": 0.6666666666666666,
+            "support": 2.0
+          },
+          "accuracy": 0.6,
+          "macro avg": {
+            "precision": 0.5833333333333334,
+            "recall": 0.5833333333333334,
+            "f1-score": 0.5555555555555555,
+            "support": 10.0
+          },
+          "weighted avg": {
+            "precision": 0.55,
+            "recall": 0.6,
+            "f1-score": 0.5333333333333333,
+            "support": 10.0
+          }
+        }
+      },
+      "test_errors": [
+        {
+          "question_id": "CH2-Q021",
+          "question": "Dans l’exemple « la ferme », quelle séquence d’étiquettes le modèle de Markov caché (HMM) choisit-il et avec quelles probabilités ?",
+          "true_label": "calcul",
+          "pred_label": "definition"
+        },
+        {
+          "question_id": "CH2-Q015",
+          "question": "À quoi servent les jetons génériques (placeholders) comme <url>, <tel> et <num> ?",
+          "true_label": "factuelle",
+          "pred_label": "explication"
+        },
+        {
+          "question_id": "CH2-Q024",
+          "question": "Comment évalue-t-on la NER, et pourquoi prédire « Awa » seul au lieu de « Awa Ouédraogo » est-il une erreur ?",
+          "true_label": "explication",
+          "pred_label": "definition"
+        },
+        {
+          "question_id": "CH2-Q014",
+          "question": "Quel est le piège Unicode lié au caractère « é » et comment l’éviter ?",
+          "true_label": "explication",
+          "pred_label": "definition"
+        }
+      ]
+    },
+    "MLPClassifier": {
+      "best_params_from_val": {
+        "hidden_layer_sizes": [
+          64
+        ],
+        "alpha": 0.001
+      },
+      "val_metrics": {
+        "accuracy": 0.5,
+        "precision_macro": 0.3333,
+        "recall_macro": 0.4167,
+        "f1_macro": 0.3667,
+        "f1_weighted": 0.425,
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ]
+        ],
+        "report_per_class": {
+          "calcul": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 1.0
+          },
+          "comparaison": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 1.0
+          },
+          "definition": {
+            "precision": 0.3333333333333333,
+            "recall": 0.5,
+            "f1-score": 0.4,
+            "support": 2.0
+          },
+          "exemple_application": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 1.0
+          },
+          "explication": {
+            "precision": 0.6666666666666666,
+            "recall": 1.0,
+            "f1-score": 0.8,
+            "support": 2.0
+          },
+          "factuelle": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 1.0
+          },
+          "accuracy": 0.5,
+          "macro avg": {
+            "precision": 0.3333333333333333,
+            "recall": 0.4166666666666667,
+            "f1-score": 0.3666666666666667,
+            "support": 8.0
+          },
+          "weighted avg": {
+            "precision": 0.375,
+            "recall": 0.5,
+            "f1-score": 0.42500000000000004,
+            "support": 8.0
+          }
+        }
+      },
+      "test_metrics": {
+        "accuracy": 0.6,
+        "precision_macro": 0.5,
+        "recall_macro": 0.5,
+        "f1_macro": 0.4722,
+        "f1_weighted": 0.5333,
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            3,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ]
+        ],
+        "report_per_class": {
+          "calcul": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 1.0
+          },
+          "comparaison": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 1.0
+          },
+          "definition": {
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1-score": 0.6666666666666666,
+            "support": 3.0
+          },
+          "exemple_application": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 1.0
+          },
+          "explication": {
+            "precision": 0.5,
+            "recall": 0.5,
+            "f1-score": 0.5,
+            "support": 2.0
+          },
+          "factuelle": {
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1-score": 0.6666666666666666,
+            "support": 2.0
+          },
+          "accuracy": 0.6,
+          "macro avg": {
+            "precision": 0.5,
+            "recall": 0.5,
+            "f1-score": 0.47222222222222215,
+            "support": 10.0
+          },
+          "weighted avg": {
+            "precision": 0.55,
+            "recall": 0.6,
+            "f1-score": 0.5333333333333333,
+            "support": 10.0
+          }
+        }
+      },
+      "test_errors": [
+        {
+          "question_id": "CH2-Q021",
+          "question": "Dans l’exemple « la ferme », quelle séquence d’étiquettes le modèle de Markov caché (HMM) choisit-il et avec quelles probabilités ?",
+          "true_label": "calcul",
+          "pred_label": "definition"
+        },
+        {
+          "question_id": "CH2-Q015",
+          "question": "À quoi servent les jetons génériques (placeholders) comme <url>, <tel> et <num> ?",
+          "true_label": "factuelle",
+          "pred_label": "explication"
+        },
+        {
+          "question_id": "CH2-Q024",
+          "question": "Comment évalue-t-on la NER, et pourquoi prédire « Awa » seul au lieu de « Awa Ouédraogo » est-il une erreur ?",
+          "true_label": "explication",
+          "pred_label": "definition"
+        },
+        {
+          "question_id": "CH1-Q008",
+          "question": "Quelles sont les trois tâches NLP présentées dans le tableau et quelle sortie produit chacune ?",
+          "true_label": "exemple_application",
+          "pred_label": "definition"
+        }
+      ]
+    }
+  },
+  "grouped_5fold_cv": {
+    "MultinomialNB": {
+      "cv_f1_macro_mean": 0.2298,
+      "cv_f1_macro_std": 0.1119,
+      "cv_accuracy_mean": 0.4,
+      "fold_f1_macros": [
+        0.4028,
+        0.2063,
+        0.1389,
+        0.2698,
+        0.131
+      ]
+    },
+    "LogisticRegression": {
+      "cv_f1_macro_mean": 0.4705,
+      "cv_f1_macro_std": 0.2125,
+      "cv_accuracy_mean": 0.58,
+      "fold_f1_macros": [
+        0.8,
+        0.373,
+        0.5619,
+        0.2778,
+        0.3397
+      ]
+    },
+    "LinearSVC": {
+      "cv_f1_macro_mean": 0.48,
+      "cv_f1_macro_std": 0.2081,
+      "cv_accuracy_mean": 0.6,
+      "fold_f1_macros": [
+        0.8,
+        0.4206,
+        0.5619,
+        0.2778,
+        0.3397
+      ]
+    },
+    "MLPClassifier": {
+      "cv_f1_macro_mean": 0.4098,
+      "cv_f1_macro_std": 0.1973,
+      "cv_accuracy_mean": 0.54,
+      "fold_f1_macros": [
+        0.7361,
+        0.4048,
+        0.3333,
+        0.2056,
+        0.3694
+      ]
+    }
+  },
+  "secondary_target_difficulte_5fold_cv": {
+    "MultinomialNB": {
+      "cv_f1_macro_mean": 0.4021,
+      "cv_f1_macro_std": 0.1027,
+      "cv_accuracy_mean": 0.6566,
+      "fold_f1_macros": [
+        0.4889,
+        0.4333,
+        0.3714,
+        0.4786,
+        0.2381
+      ]
+    },
+    "LogisticRegression": {
+      "cv_f1_macro_mean": 0.3633,
+      "cv_f1_macro_std": 0.1014,
+      "cv_accuracy_mean": 0.5543,
+      "fold_f1_macros": [
+        0.5079,
+        0.3714,
+        0.3667,
+        0.3481,
+        0.2222
+      ]
+    },
+    "LinearSVC": {
+      "cv_f1_macro_mean": 0.4047,
+      "cv_f1_macro_std": 0.1176,
+      "cv_accuracy_mean": 0.6343,
+      "fold_f1_macros": [
+        0.5079,
+        0.4333,
+        0.4683,
+        0.4091,
+        0.2051
+      ]
+    },
+    "MLPClassifier": {
+      "cv_f1_macro_mean": 0.3664,
+      "cv_f1_macro_std": 0.0906,
+      "cv_accuracy_mean": 0.5766,
+      "fold_f1_macros": [
+        0.5079,
+        0.3714,
+        0.3481,
+        0.3481,
+        0.2564
+      ]
+    }
+  },
+  "selected_best_model": {
+    "model_name": "LinearSVC",
+    "selection_criterion": "grouped_5fold_cv_f1_macro_then_val",
+    "params": {
+      "C": 0.25
+    },
+    "artifact_path": "C:\\Users\\USER\\Desktop\\3A IA\\NLP\\PROJET\\CAMPUS_ASSIST_NPL\\artifacts\\classifier.joblib"
+  }
+}
