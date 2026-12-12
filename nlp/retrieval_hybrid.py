@@ -74,9 +74,11 @@ class HybridRetriever:
                 rank_s, s_score = sem_ranks[pid]
                 rrf_raw += self.weight_semantic / (self.rrf_k + rank_s)
 
+            conf = 0.45 * min(t_score / 0.25, 1.0) + 0.55 * max(s_score, 0.0)
             fused.append({
                 **self.passages_by_id[pid],
                 "score": float(rrf_raw / max_theoretical),
+                "confidence_score": float(round(conf, 4)),
                 "tfidf_score": float(t_score),
                 "semantic_score": float(s_score),
             })

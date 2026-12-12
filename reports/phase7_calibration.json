@@ -1,0 +1,50 @@
+{
+  "recommended_thresholds": {
+    "tfidf": 0.14,
+    "embeddings": 0.32,
+    "hybrid": 0.28
+  },
+  "validation_calibration": {
+    "tfidf": {
+      "best_val_objective": 0.7617,
+      "threshold": 0.14
+    },
+    "embeddings": {
+      "best_val_objective": 0.835,
+      "threshold": 0.32
+    },
+    "hybrid": {
+      "best_val_objective": 0.835,
+      "threshold": 0.28
+    }
+  },
+  "test_abstention_evaluation": {
+    "tfidf": {
+      "threshold": 0.14,
+      "answerable_total": 19,
+      "answerable_coverage": 0.4211,
+      "answerable_top1_precision_when_answered": 1.0,
+      "non_answerable_total": 3,
+      "non_answerable_abstention_rate": 0.6667,
+      "false_positive_on_non_answerable": 1
+    },
+    "embeddings": {
+      "threshold": 0.32,
+      "answerable_total": 19,
+      "answerable_coverage": 1.0,
+      "answerable_top1_precision_when_answered": 0.4737,
+      "non_answerable_total": 3,
+      "non_answerable_abstention_rate": 1.0,
+      "false_positive_on_non_answerable": 0
+    },
+    "hybrid": {
+      "threshold": 0.28,
+      "answerable_total": 19,
+      "answerable_coverage": 1.0,
+      "answerable_top1_precision_when_answered": 0.6842,
+      "non_answerable_total": 3,
+      "non_answerable_abstention_rate": 1.0,
+      "false_positive_on_non_answerable": 0
+    }
+  }
+}
