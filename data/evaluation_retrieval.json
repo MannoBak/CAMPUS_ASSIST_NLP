@@ -1,98 +1,226 @@
-
 [
-    {
-        "question": "Qu'est-ce que le langage naturel ?",
-        "passage_ids_pertinents": ["CH1-P001"],
-        "repondabilite": "repondable"
-    },
-    {
-        "question": "Quelles langues les êtres humains utilisent-ils pour communiquer ?",
-        "passage_ids_pertinents": ["CH1-P001"],
-        "repondabilite": "repondable"
-    },
-    {
-        "question": "Comment les humains expriment-ils leurs pensées et transmettent-ils des informations ?",
-        "passage_ids_pertinents": ["CH1-P001"],
-        "repondabilite": "repondable"
-    },
-    {
-        "question": "Que signifie TALN et quel est son équivalent anglais ?",
-        "passage_ids_pertinents": ["CH1-P002"],
-        "repondabilite": "repondable"
-    },
-    {
-        "question": "Quel est l'objectif du traitement automatique du langage naturel ?",
-        "passage_ids_pertinents": ["CH1-P002"],
-        "repondabilite": "repondable"
-    },
-    {
-        "question": "Qu'est-ce qu'un token en traitement automatique du langage ?",
-        "passage_ids_pertinents": ["CH1-P004"],
-        "repondabilite": "repondable"
-    },
-    {
-        "question": "Quelle différence existe-t-il entre NLP, NLU et NLG ?",
-        "passage_ids_pertinents": ["CH1-P016"],
-        "repondabilite": "repondable"
-    },
-    {
-        "question": "Quelles sont les principales difficultés rencontrées lors du traitement du langage humain ?",
-        "passage_ids_pertinents": ["CH1-P018"],
-        "repondabilite": "repondable"
-    },
-    {
-        "question": "Pourquoi l'ambiguïté et la coréférence compliquent-elles la compréhension d'un texte ?",
-        "passage_ids_pertinents": ["CH1-P018"],
-        "repondabilite": "repondable"
-    },
-    {
-        "question": "Qu'est-ce que le code-switching dans les langues ?",
-        "passage_ids_pertinents": ["CH1-P019"],
-        "repondabilite": "repondable"
-    },
-    {
-        "question": "Pourquoi les langues nationales burkinabè posent-elles des défis aux systèmes NLP ?",
-        "passage_ids_pertinents": ["CH1-P019"],
-        "repondabilite": "repondable"
-    },
-    {
-        "question": "Pourquoi effectuer un prétraitement des textes avant une analyse de sentiment ?",
-        "passage_ids_pertinents": ["CH2-P002"],
-        "repondabilite": "repondable"
-    },
-    {
-        "question": "Comment découper automatiquement un texte en phrases ?",
-        "passage_ids_pertinents": ["CH2-P008"],
-        "repondabilite": "repondable"
-    },
-    {
-        "question": "À quoi sert la conversion des lettres en minuscules dans le prétraitement ?",
-        "passage_ids_pertinents": ["CH2-P013"],
-        "repondabilite": "repondable"
-    },
-    {
-        "question": "Pourquoi faut-il normaliser les caractères Unicode ?",
-        "passage_ids_pertinents": ["CH2-P014"],
-        "repondabilite": "repondable"
-    },
-    {
-        "question": "Quelle est la différence entre la racinisation et la lemmatisation ?",
-        "passage_ids_pertinents": ["CH2-P018"],
-        "repondabilite": "repondable"
-    },
-    {
-        "question": "À quoi sert le format BIO dans la reconnaissance d'entités nommées ?",
-        "passage_ids_pertinents": ["CH2-P023"],
-        "repondabilite": "repondable"
-    },
-    {
-        "question": "Comment remplacer une roue de voiture ?",
-        "passage_ids_pertinents": [],
-        "repondabilite": "non_repondable"
-    },
-    {
-        "question": "Quelle est la recette traditionnelle du gâteau au chocolat ?",
-        "passage_ids_pertinents": [],
-        "repondabilite": "non_repondable"
-    }
+  {
+    "question": "Qu'est-ce que le langage naturel ?",
+    "passage_ids_pertinents": ["CH1-P001"],
+    "repondabilite": "repondable",
+    "category": "direct",
+    "split": "val"
+  },
+  {
+    "question": "Que signifie TALN et quel est son équivalent anglais ?",
+    "passage_ids_pertinents": ["CH1-P002"],
+    "repondabilite": "repondable",
+    "category": "acronyme_technique",
+    "split": "val"
+  },
+  {
+    "question": "Qu'est-ce qu'un token en traitement automatique du langage ?",
+    "passage_ids_pertinents": ["CH1-P004"],
+    "repondabilite": "repondable",
+    "category": "direct",
+    "split": "val"
+  },
+  {
+    "question": "Comment exprime-t-on la fonction de perte pour une classification binaire ?",
+    "passage_ids_pertinents": ["CH1-P010"],
+    "repondabilite": "repondable",
+    "category": "direct",
+    "split": "val"
+  },
+  {
+    "question": "Comment transformer des phrases en vecteurs numériques pour comparer deux textes ?",
+    "passage_ids_pertinents": ["CH1-P006", "CH1-P007"],
+    "repondabilite": "repondable",
+    "category": "paraphrase",
+    "split": "val"
+  },
+  {
+    "question": "Pourquoi ne faut-il pas découper une phrase uniquement sur les points ?",
+    "passage_ids_pertinents": ["CH2-P008"],
+    "repondabilite": "repondable",
+    "category": "paraphrase",
+    "split": "val"
+  },
+  {
+    "question": "Quel montant de financement a été supprimé à la suite du rapport ALPAC ?",
+    "passage_ids_pertinents": [],
+    "repondabilite": "non_repondable",
+    "category": "piege_domaine",
+    "split": "val"
+  },
+  {
+    "question": "Quelle loi burkinabè précise encadre la protection des données personnelles ?",
+    "passage_ids_pertinents": [],
+    "repondabilite": "non_repondable",
+    "category": "piege_domaine",
+    "split": "val"
+  },
+  {
+    "question": "Comment remplacer une roue de voiture ?",
+    "passage_ids_pertinents": [],
+    "repondabilite": "non_repondable",
+    "category": "hors_corpus",
+    "split": "val"
+  },
+  {
+    "question": "Quelle est la recette traditionnelle du gâteau au chocolat ?",
+    "passage_ids_pertinents": [],
+    "repondabilite": "non_repondable",
+    "category": "hors_corpus",
+    "split": "val"
+  },
+  {
+    "question": "Quelles langues les êtres humains utilisent-ils pour communiquer ?",
+    "passage_ids_pertinents": ["CH1-P001"],
+    "repondabilite": "repondable",
+    "category": "direct",
+    "split": "test"
+  },
+  {
+    "question": "Quel est l'objectif du traitement automatique du langage naturel ?",
+    "passage_ids_pertinents": ["CH1-P002"],
+    "repondabilite": "repondable",
+    "category": "direct",
+    "split": "test"
+  },
+  {
+    "question": "Quelle différence existe-t-il entre NLP, NLU et NLG ?",
+    "passage_ids_pertinents": ["CH1-P016"],
+    "repondabilite": "repondable",
+    "category": "acronyme_technique",
+    "split": "test"
+  },
+  {
+    "question": "Pourquoi les langues nationales burkinabè posent-elles des défis aux systèmes NLP ?",
+    "passage_ids_pertinents": ["CH1-P019"],
+    "repondabilite": "repondable",
+    "category": "direct",
+    "split": "test"
+  },
+  {
+    "question": "Quelle est la différence entre la racinisation et la lemmatisation ?",
+    "passage_ids_pertinents": ["CH2-P018"],
+    "repondabilite": "repondable",
+    "category": "direct",
+    "split": "test"
+  },
+  {
+    "question": "À quoi sert le format BIO dans la reconnaissance d'entités nommées ?",
+    "passage_ids_pertinents": ["CH2-P023"],
+    "repondabilite": "repondable",
+    "category": "acronyme_technique",
+    "split": "test"
+  },
+  {
+    "question": "Qu'est-ce que l'étiquetage grammatical POS et le standard UD ?",
+    "passage_ids_pertinents": ["CH2-P020"],
+    "repondabilite": "repondable",
+    "category": "acronyme_technique",
+    "split": "test"
+  },
+  {
+    "question": "Quelle est la distinction entre exactitude (accuracy) et précision ?",
+    "passage_ids_pertinents": ["CH1-P024"],
+    "repondabilite": "repondable",
+    "category": "direct",
+    "split": "test"
+  },
+  {
+    "question": "Comment fonctionne l'algorithme de Viterbi dans les modèles HMM ?",
+    "passage_ids_pertinents": ["CH2-P021"],
+    "repondabilite": "repondable",
+    "category": "direct",
+    "split": "test"
+  },
+  {
+    "question": "Quelles sont les erreurs typiques de sur-racinisation et sous-racinisation ?",
+    "passage_ids_pertinents": ["CH2-P019"],
+    "repondabilite": "repondable",
+    "category": "direct",
+    "split": "test"
+  },
+  {
+    "question": "Comment éviter que des informations confidentielles sur des personnes soient exposées dans des enregistrements ?",
+    "passage_ids_pertinents": ["CH1-P021"],
+    "repondabilite": "repondable",
+    "category": "paraphrase",
+    "split": "test"
+  },
+  {
+    "question": "Pourquoi un programme éprouve-t-il des difficultés à identifier à qui renvoie un pronom ambigu dans une phrase ?",
+    "passage_ids_pertinents": ["CH1-P018"],
+    "repondabilite": "repondable",
+    "category": "paraphrase",
+    "split": "test"
+  },
+  {
+    "question": "Comment évaluer géométriquement la proximité thématique entre deux documents vectorisés ?",
+    "passage_ids_pertinents": ["CH1-P007"],
+    "repondabilite": "repondable",
+    "category": "paraphrase",
+    "split": "test"
+  },
+  {
+    "question": "Pourquoi le nombre de mots distincts continue-t-il toujours d'augmenter à mesure qu'on agrandit un recueil de textes ?",
+    "passage_ids_pertinents": ["CH2-P010"],
+    "repondabilite": "repondable",
+    "category": "paraphrase",
+    "split": "test"
+  },
+  {
+    "question": "Comment éviter qu'une même lettre accentuée encodée différemment crée deux entrées distinctes en mémoire ?",
+    "passage_ids_pertinents": ["CH2-P014"],
+    "repondabilite": "repondable",
+    "category": "paraphrase",
+    "split": "test"
+  },
+  {
+    "question": "Pourquoi est-il risqué d'éliminer les petits mots grammaticaux courants avant d'analyser le mécontentement d'un usager ?",
+    "passage_ids_pertinents": ["CH2-P017"],
+    "repondabilite": "repondable",
+    "category": "paraphrase",
+    "split": "test"
+  },
+  {
+    "question": "Quel mécanisme segmente un terme inédit en fragments fréquents pour contourner le problème des mots absents du dictionnaire ?",
+    "passage_ids_pertinents": ["CH2-P011", "CH2-P012"],
+    "repondabilite": "repondable",
+    "category": "paraphrase",
+    "split": "test"
+  },
+  {
+    "question": "Comment masquer des données sensibles comme un contact téléphonique tout en conservant le signal qu'un tel élément figurait dans le texte ?",
+    "passage_ids_pertinents": ["CH2-P015"],
+    "repondabilite": "repondable",
+    "category": "paraphrase",
+    "split": "test"
+  },
+  {
+    "question": "Comment l'ordre d'exécution entre passage en minuscules et retrait des mots fréquents modifie-t-il le résultat ?",
+    "passage_ids_pertinents": ["CH2-P006"],
+    "repondabilite": "repondable",
+    "category": "paraphrase",
+    "split": "test"
+  },
+  {
+    "question": "Quel est le cours actuel du Bitcoin en dollars américains ?",
+    "passage_ids_pertinents": [],
+    "repondabilite": "non_repondable",
+    "category": "hors_corpus",
+    "split": "test"
+  },
+  {
+    "question": "Quels sont les horaires d'ouverture de la bibliothèque universitaire le dimanche ?",
+    "passage_ids_pertinents": [],
+    "repondabilite": "non_repondable",
+    "category": "hors_corpus",
+    "split": "test"
+  },
+  {
+    "question": "Comment configurer un pare-feu iptables sous Ubuntu Server ?",
+    "passage_ids_pertinents": [],
+    "repondabilite": "non_repondable",
+    "category": "hors_corpus",
+    "split": "test"
+  }
 ]
