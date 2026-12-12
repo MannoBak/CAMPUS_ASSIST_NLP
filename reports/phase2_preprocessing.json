@@ -1,0 +1,1078 @@
+{
+  "metadata": {
+    "timestamp_utc": "2026-12-12T20:42:36.616768+00:00",
+    "git_commit": "318a071",
+    "python_version": "3.12.3",
+    "os": "Windows-10-10.0.19045-SP0",
+    "cpu_count": 4,
+    "device": "cpu",
+    "torch_version": "2.15.0+cpu",
+    "csv_sha256": "bc2376f12b8ea879b77043c3f0af415650d662a4759a898877e1556acd958626",
+    "seed": 42
+  },
+  "counts": {
+    "questions": 50,
+    "passages_uniques": 43
+  },
+  "corpus_variants": {
+    "raw": {
+      "variant": "raw",
+      "total_tokens": 6053,
+      "vocab_size": 2201,
+      "hapax_count": 1479,
+      "hapax_ratio": 0.672,
+      "mean_tokens_per_doc": 65.09,
+      "median_tokens_per_doc": 25,
+      "min_tokens_per_doc": 5,
+      "max_tokens_per_doc": 338,
+      "top_15_terms": [
+        [
+          "de",
+          185
+        ],
+        [
+          "«",
+          145
+        ],
+        [
+          "et",
+          121
+        ],
+        [
+          ":",
+          120
+        ],
+        [
+          "la",
+          119
+        ],
+        [
+          "le",
+          115
+        ],
+        [
+          "»",
+          99
+        ],
+        [
+          "=",
+          95
+        ],
+        [
+          "des",
+          84
+        ],
+        [
+          "les",
+          82
+        ],
+        [
+          "un",
+          75
+        ],
+        [
+          "est",
+          73
+        ],
+        [
+          "?",
+          56
+        ],
+        [
+          "à",
+          51
+        ],
+        [
+          "une",
+          50
+        ]
+      ]
+    },
+    "normalized": {
+      "variant": "normalized",
+      "total_tokens": 5553,
+      "vocab_size": 1511,
+      "hapax_count": 828,
+      "hapax_ratio": 0.548,
+      "mean_tokens_per_doc": 59.71,
+      "median_tokens_per_doc": 23,
+      "min_tokens_per_doc": 6,
+      "max_tokens_per_doc": 341,
+      "top_15_terms": [
+        [
+          "de",
+          188
+        ],
+        [
+          "le",
+          166
+        ],
+        [
+          "la",
+          139
+        ],
+        [
+          "et",
+          122
+        ],
+        [
+          "les",
+          99
+        ],
+        [
+          "1",
+          98
+        ],
+        [
+          "un",
+          89
+        ],
+        [
+          "est",
+          87
+        ],
+        [
+          "des",
+          85
+        ],
+        [
+          "0",
+          69
+        ],
+        [
+          "à",
+          56
+        ],
+        [
+          "une",
+          56
+        ],
+        [
+          "p",
+          56
+        ],
+        [
+          "en",
+          48
+        ],
+        [
+          "mots",
+          45
+        ]
+      ]
+    },
+    "no_stopwords_safe": {
+      "variant": "no_stopwords_safe",
+      "total_tokens": 3908,
+      "vocab_size": 1463,
+      "hapax_count": 824,
+      "hapax_ratio": 0.5632,
+      "mean_tokens_per_doc": 42.02,
+      "median_tokens_per_doc": 15,
+      "min_tokens_per_doc": 4,
+      "max_tokens_per_doc": 257,
+      "top_15_terms": [
+        [
+          "1",
+          98
+        ],
+        [
+          "0",
+          69
+        ],
+        [
+          "p",
+          56
+        ],
+        [
+          "mots",
+          45
+        ],
+        [
+          "2",
+          44
+        ],
+        [
+          "réseau",
+          43
+        ],
+        [
+          "mot",
+          35
+        ],
+        [
+          "lent",
+          32
+        ],
+        [
+          "t",
+          32
+        ],
+        [
+          "vocabulaire",
+          24
+        ],
+        [
+          "pas",
+          23
+        ],
+        [
+          "v",
+          23
+        ],
+        [
+          "que",
+          22
+        ],
+        [
+          "corpus",
+          21
+        ],
+        [
+          "c",
+          20
+        ]
+      ]
+    },
+    "no_stopwords_standard": {
+      "variant": "no_stopwords_standard",
+      "total_tokens": 3777,
+      "vocab_size": 1453,
+      "hapax_count": 824,
+      "hapax_ratio": 0.5671,
+      "mean_tokens_per_doc": 40.61,
+      "median_tokens_per_doc": 14,
+      "min_tokens_per_doc": 3,
+      "max_tokens_per_doc": 249,
+      "top_15_terms": [
+        [
+          "1",
+          98
+        ],
+        [
+          "0",
+          69
+        ],
+        [
+          "p",
+          56
+        ],
+        [
+          "mots",
+          45
+        ],
+        [
+          "2",
+          44
+        ],
+        [
+          "réseau",
+          43
+        ],
+        [
+          "mot",
+          35
+        ],
+        [
+          "lent",
+          32
+        ],
+        [
+          "t",
+          32
+        ],
+        [
+          "vocabulaire",
+          24
+        ],
+        [
+          "v",
+          23
+        ],
+        [
+          "corpus",
+          21
+        ],
+        [
+          "c",
+          20
+        ],
+        [
+          "5",
+          20
+        ],
+        [
+          "peut",
+          19
+        ]
+      ]
+    }
+  },
+  "questions_variants": {
+    "raw": {
+      "variant": "raw",
+      "total_tokens": 813,
+      "vocab_size": 381,
+      "hapax_count": 287,
+      "hapax_ratio": 0.7533,
+      "mean_tokens_per_doc": 16.26,
+      "median_tokens_per_doc": 16.0,
+      "min_tokens_per_doc": 5,
+      "max_tokens_per_doc": 30,
+      "top_15_terms": [
+        [
+          "?",
+          49
+        ],
+        [
+          "et",
+          38
+        ],
+        [
+          "le",
+          29
+        ],
+        [
+          "la",
+          29
+        ],
+        [
+          "de",
+          25
+        ],
+        [
+          "«",
+          18
+        ],
+        [
+          "»",
+          15
+        ],
+        [
+          "est",
+          13
+        ],
+        [
+          "les",
+          11
+        ],
+        [
+          "Pourquoi",
+          10
+        ],
+        [
+          "que",
+          9
+        ],
+        [
+          "Quelle",
+          9
+        ],
+        [
+          "un",
+          9
+        ],
+        [
+          "Qu’est-ce",
+          7
+        ],
+        [
+          "à",
+          7
+        ]
+      ]
+    },
+    "normalized": {
+      "variant": "normalized",
+      "total_tokens": 789,
+      "vocab_size": 348,
+      "hapax_count": 252,
+      "hapax_ratio": 0.7241,
+      "mean_tokens_per_doc": 15.78,
+      "median_tokens_per_doc": 15.5,
+      "min_tokens_per_doc": 6,
+      "max_tokens_per_doc": 29,
+      "top_15_terms": [
+        [
+          "et",
+          38
+        ],
+        [
+          "le",
+          33
+        ],
+        [
+          "la",
+          29
+        ],
+        [
+          "de",
+          25
+        ],
+        [
+          "est",
+          18
+        ],
+        [
+          "il",
+          18
+        ],
+        [
+          "t",
+          17
+        ],
+        [
+          "pourquoi",
+          16
+        ],
+        [
+          "que",
+          14
+        ],
+        [
+          "quelle",
+          13
+        ],
+        [
+          "les",
+          11
+        ],
+        [
+          "on",
+          10
+        ],
+        [
+          "ce",
+          9
+        ],
+        [
+          "un",
+          9
+        ],
+        [
+          "comment",
+          9
+        ]
+      ]
+    },
+    "no_stopwords_safe": {
+      "variant": "no_stopwords_safe",
+      "total_tokens": 502,
+      "vocab_size": 317,
+      "hapax_count": 247,
+      "hapax_ratio": 0.7792,
+      "mean_tokens_per_doc": 10.04,
+      "median_tokens_per_doc": 10.0,
+      "min_tokens_per_doc": 4,
+      "max_tokens_per_doc": 19,
+      "top_15_terms": [
+        [
+          "t",
+          17
+        ],
+        [
+          "pourquoi",
+          16
+        ],
+        [
+          "que",
+          14
+        ],
+        [
+          "quelle",
+          13
+        ],
+        [
+          "comment",
+          9
+        ],
+        [
+          "qu’est",
+          7
+        ],
+        [
+          "quel",
+          7
+        ],
+        [
+          "quelles",
+          6
+        ],
+        [
+          "entre",
+          6
+        ],
+        [
+          "nlp",
+          6
+        ],
+        [
+          "différence",
+          5
+        ],
+        [
+          "mots",
+          5
+        ],
+        [
+          "1",
+          5
+        ],
+        [
+          "quels",
+          5
+        ],
+        [
+          "prétraitement",
+          5
+        ]
+      ]
+    },
+    "no_stopwords_standard": {
+      "variant": "no_stopwords_standard",
+      "total_tokens": 452,
+      "vocab_size": 310,
+      "hapax_count": 247,
+      "hapax_ratio": 0.7968,
+      "mean_tokens_per_doc": 9.04,
+      "median_tokens_per_doc": 9.0,
+      "min_tokens_per_doc": 3,
+      "max_tokens_per_doc": 19,
+      "top_15_terms": [
+        [
+          "t",
+          17
+        ],
+        [
+          "pourquoi",
+          16
+        ],
+        [
+          "comment",
+          9
+        ],
+        [
+          "qu’est",
+          7
+        ],
+        [
+          "entre",
+          6
+        ],
+        [
+          "nlp",
+          6
+        ],
+        [
+          "différence",
+          5
+        ],
+        [
+          "mots",
+          5
+        ],
+        [
+          "1",
+          5
+        ],
+        [
+          "prétraitement",
+          5
+        ],
+        [
+          "mot",
+          5
+        ],
+        [
+          "peut",
+          4
+        ],
+        [
+          "réseau",
+          4
+        ],
+        [
+          "vocabulaire",
+          4
+        ],
+        [
+          "langage",
+          3
+        ]
+      ]
+    }
+  },
+  "passages_variants": {
+    "raw": {
+      "variant": "raw",
+      "total_tokens": 5240,
+      "vocab_size": 2092,
+      "hapax_count": 1487,
+      "hapax_ratio": 0.7108,
+      "mean_tokens_per_doc": 121.86,
+      "median_tokens_per_doc": 108,
+      "min_tokens_per_doc": 39,
+      "max_tokens_per_doc": 338,
+      "top_15_terms": [
+        [
+          "de",
+          160
+        ],
+        [
+          "«",
+          127
+        ],
+        [
+          ":",
+          120
+        ],
+        [
+          "=",
+          91
+        ],
+        [
+          "la",
+          90
+        ],
+        [
+          "le",
+          86
+        ],
+        [
+          "»",
+          84
+        ],
+        [
+          "et",
+          83
+        ],
+        [
+          "des",
+          77
+        ],
+        [
+          "les",
+          71
+        ],
+        [
+          "un",
+          66
+        ],
+        [
+          "est",
+          60
+        ],
+        [
+          "une",
+          46
+        ],
+        [
+          "à",
+          44
+        ],
+        [
+          "Le",
+          37
+        ]
+      ]
+    },
+    "normalized": {
+      "variant": "normalized",
+      "total_tokens": 4764,
+      "vocab_size": 1469,
+      "hapax_count": 887,
+      "hapax_ratio": 0.6038,
+      "mean_tokens_per_doc": 110.79,
+      "median_tokens_per_doc": 96,
+      "min_tokens_per_doc": 36,
+      "max_tokens_per_doc": 341,
+      "top_15_terms": [
+        [
+          "de",
+          163
+        ],
+        [
+          "le",
+          133
+        ],
+        [
+          "la",
+          110
+        ],
+        [
+          "1",
+          93
+        ],
+        [
+          "les",
+          88
+        ],
+        [
+          "et",
+          84
+        ],
+        [
+          "un",
+          80
+        ],
+        [
+          "des",
+          78
+        ],
+        [
+          "est",
+          69
+        ],
+        [
+          "0",
+          68
+        ],
+        [
+          "p",
+          54
+        ],
+        [
+          "une",
+          52
+        ],
+        [
+          "à",
+          48
+        ],
+        [
+          "2",
+          44
+        ],
+        [
+          "en",
+          41
+        ]
+      ]
+    },
+    "no_stopwords_safe": {
+      "variant": "no_stopwords_safe",
+      "total_tokens": 3406,
+      "vocab_size": 1421,
+      "hapax_count": 881,
+      "hapax_ratio": 0.62,
+      "mean_tokens_per_doc": 79.21,
+      "median_tokens_per_doc": 68,
+      "min_tokens_per_doc": 24,
+      "max_tokens_per_doc": 257,
+      "top_15_terms": [
+        [
+          "1",
+          93
+        ],
+        [
+          "0",
+          68
+        ],
+        [
+          "p",
+          54
+        ],
+        [
+          "2",
+          44
+        ],
+        [
+          "mots",
+          40
+        ],
+        [
+          "réseau",
+          39
+        ],
+        [
+          "mot",
+          30
+        ],
+        [
+          "lent",
+          29
+        ],
+        [
+          "v",
+          22
+        ],
+        [
+          "c",
+          20
+        ],
+        [
+          "5",
+          20
+        ],
+        [
+          "pas",
+          20
+        ],
+        [
+          "vocabulaire",
+          20
+        ],
+        [
+          "3",
+          18
+        ],
+        [
+          "corpus",
+          18
+        ]
+      ]
+    },
+    "no_stopwords_standard": {
+      "variant": "no_stopwords_standard",
+      "total_tokens": 3325,
+      "vocab_size": 1414,
+      "hapax_count": 881,
+      "hapax_ratio": 0.6231,
+      "mean_tokens_per_doc": 77.33,
+      "median_tokens_per_doc": 63,
+      "min_tokens_per_doc": 22,
+      "max_tokens_per_doc": 249,
+      "top_15_terms": [
+        [
+          "1",
+          93
+        ],
+        [
+          "0",
+          68
+        ],
+        [
+          "p",
+          54
+        ],
+        [
+          "2",
+          44
+        ],
+        [
+          "mots",
+          40
+        ],
+        [
+          "réseau",
+          39
+        ],
+        [
+          "mot",
+          30
+        ],
+        [
+          "lent",
+          29
+        ],
+        [
+          "v",
+          22
+        ],
+        [
+          "c",
+          20
+        ],
+        [
+          "5",
+          20
+        ],
+        [
+          "vocabulaire",
+          20
+        ],
+        [
+          "3",
+          18
+        ],
+        [
+          "corpus",
+          18
+        ],
+        [
+          "s",
+          18
+        ]
+      ]
+    }
+  },
+  "linguistic_probes": {
+    "l'attention": {
+      "raw": [
+        "l'attention"
+      ],
+      "normalized": [
+        "l'attention"
+      ],
+      "no_stopwords_safe": [
+        "l'attention"
+      ],
+      "no_stopwords_standard": [
+        "l'attention"
+      ]
+    },
+    "n'est": {
+      "raw": [
+        "n'est"
+      ],
+      "normalized": [
+        "n'est"
+      ],
+      "no_stopwords_safe": [
+        "n'est"
+      ],
+      "no_stopwords_standard": [
+        "n'est"
+      ]
+    },
+    "TF-IDF": {
+      "raw": [
+        "TF-IDF"
+      ],
+      "normalized": [
+        "tf",
+        "idf"
+      ],
+      "no_stopwords_safe": [
+        "tf",
+        "idf"
+      ],
+      "no_stopwords_standard": [
+        "tf",
+        "idf"
+      ]
+    },
+    "BERT": {
+      "raw": [
+        "BERT"
+      ],
+      "normalized": [
+        "bert"
+      ],
+      "no_stopwords_safe": [
+        "bert"
+      ],
+      "no_stopwords_standard": [
+        "bert"
+      ]
+    },
+    "3,14": {
+      "raw": [
+        "3,14"
+      ],
+      "normalized": [
+        "3",
+        "14"
+      ],
+      "no_stopwords_safe": [
+        "3",
+        "14"
+      ],
+      "no_stopwords_standard": [
+        "3",
+        "14"
+      ]
+    },
+    "le mooré, le dioula et le fulfuldé": {
+      "raw": [
+        "le",
+        "mooré,",
+        "le",
+        "dioula",
+        "et",
+        "le",
+        "fulfuldé"
+      ],
+      "normalized": [
+        "le",
+        "mooré",
+        "le",
+        "dioula",
+        "et",
+        "le",
+        "fulfuldé"
+      ],
+      "no_stopwords_safe": [
+        "mooré",
+        "dioula",
+        "fulfuldé"
+      ],
+      "no_stopwords_standard": [
+        "mooré",
+        "dioula",
+        "fulfuldé"
+      ]
+    },
+    "possible ou impossible": {
+      "raw": [
+        "possible",
+        "ou",
+        "impossible"
+      ],
+      "normalized": [
+        "possible",
+        "ou",
+        "impossible"
+      ],
+      "no_stopwords_safe": [
+        "possible",
+        "impossible"
+      ],
+      "no_stopwords_standard": [
+        "possible",
+        "impossible"
+      ]
+    },
+    "le réseau est lent": {
+      "raw": [
+        "le",
+        "réseau",
+        "est",
+        "lent"
+      ],
+      "normalized": [
+        "le",
+        "réseau",
+        "est",
+        "lent"
+      ],
+      "no_stopwords_safe": [
+        "réseau",
+        "lent"
+      ],
+      "no_stopwords_standard": [
+        "réseau",
+        "lent"
+      ]
+    },
+    "le réseau n'est pas lent": {
+      "raw": [
+        "le",
+        "réseau",
+        "n'est",
+        "pas",
+        "lent"
+      ],
+      "normalized": [
+        "le",
+        "réseau",
+        "n'est",
+        "pas",
+        "lent"
+      ],
+      "no_stopwords_safe": [
+        "réseau",
+        "n'est",
+        "pas",
+        "lent"
+      ],
+      "no_stopwords_standard": [
+        "réseau",
+        "n'est",
+        "lent"
+      ]
+    }
+  },
+  "strategy_justification": "Conservation de la variante 'normalized' (NFKC + minuscules + espaces) pour les modèles TF-IDF et la recherche lexicale, complétée par des bigrammes (1,2) afin de préserver les négations ('n est pas'), les expressions composées ('auto attention', 'tf idf') et les mots interrogatifs ('qu est ce', 'pourquoi'). Les stopwords standard suppriment 'ne', 'pas' et 'qui/que', inversant le sens des phrases négatives. Les Transformers reçoivent le texte brut normalisé en Unicode uniquement (sans suppression de casse ni stopwords).",
+  "figure_path": "C:\\Users\\USER\\Desktop\\3A IA\\NLP\\PROJET\\CAMPUS_ASSIST_NPL\\reports\\figures\\phase2_lengths_vocab.png"
+}

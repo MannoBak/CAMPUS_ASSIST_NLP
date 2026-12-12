@@ -1,0 +1,201 @@
+{
+  "metadata": {
+    "timestamp_utc": "2026-12-12T20:43:17.297781+00:00",
+    "git_commit": "318a071",
+    "python_version": "3.12.3",
+    "os": "Windows-10-10.0.19045-SP0",
+    "cpu_count": 4,
+    "device": "cpu",
+    "torch_version": "2.15.0+cpu",
+    "csv_sha256": "bc2376f12b8ea879b77043c3f0af415650d662a4759a898877e1556acd958626",
+    "seed": 42
+  },
+  "configs": {
+    "tfidf_unigram": {
+      "metrics": {
+        "nombre_total_questions": 50,
+        "nombre_questions_repondables": 48,
+        "nombre_questions_non_repondables": 2,
+        "Recall@1": 0.8333333333333334,
+        "Recall@3": 0.9791666666666666,
+        "Recall@5": 0.9791666666666666,
+        "MRR@5": 0.9027777777777778,
+        "latence_mediane_ms": 5.159999942407012
+      },
+      "errors": [
+        {
+          "question_id": "CH1-Q008",
+          "question": "Quelles sont les trois tâches NLP présentées dans le tableau et quelle sortie produit chacune ?",
+          "passages_attendus": [
+            "CH1-P004"
+          ],
+          "passages_retrouves": [
+            "CH2-P005",
+            "CH2-P017",
+            "CH1-P012",
+            "CH2-P016",
+            "CH1-P024"
+          ],
+          "scores": [
+            0.1206,
+            0.1166,
+            0.1142,
+            0.0896,
+            0.0808
+          ]
+        }
+      ],
+      "all_errors_count": 1,
+      "non_answerable": [
+        {
+          "question_id": "CH1-Q018",
+          "question": "Quel montant de financement a été supprimé à la suite du rapport ALPAC ?",
+          "meilleur_score": 0.1247,
+          "passages_retrouves": [
+            "CH1-P013",
+            "CH2-P022",
+            "CH2-P015",
+            "CH2-P010",
+            "CH1-P016"
+          ]
+        },
+        {
+          "question_id": "CH1-Q024",
+          "question": "Quelle loi burkinabè précise encadre la protection des données personnelles ?",
+          "meilleur_score": 0.2238,
+          "passages_retrouves": [
+            "CH1-P021",
+            "CH2-P016",
+            "CH1-P019",
+            "CH2-P015",
+            "CH2-P010"
+          ]
+        }
+      ]
+    },
+    "tfidf_bigram": {
+      "metrics": {
+        "nombre_total_questions": 50,
+        "nombre_questions_repondables": 48,
+        "nombre_questions_non_repondables": 2,
+        "Recall@1": 0.875,
+        "Recall@3": 0.9583333333333334,
+        "Recall@5": 0.9791666666666666,
+        "MRR@5": 0.9184027777777778,
+        "latence_mediane_ms": 3.8800998590886593
+      },
+      "errors": [
+        {
+          "question_id": "CH1-Q008",
+          "question": "Quelles sont les trois tâches NLP présentées dans le tableau et quelle sortie produit chacune ?",
+          "passages_attendus": [
+            "CH1-P004"
+          ],
+          "passages_retrouves": [
+            "CH2-P005",
+            "CH2-P017",
+            "CH1-P012",
+            "CH2-P012",
+            "CH1-P015"
+          ],
+          "scores": [
+            0.0723,
+            0.0709,
+            0.0689,
+            0.0594,
+            0.0579
+          ]
+        }
+      ],
+      "all_errors_count": 1,
+      "non_answerable": [
+        {
+          "question_id": "CH1-Q018",
+          "question": "Quel montant de financement a été supprimé à la suite du rapport ALPAC ?",
+          "meilleur_score": 0.0996,
+          "passages_retrouves": [
+            "CH1-P013",
+            "CH2-P022",
+            "CH2-P015",
+            "CH2-P010",
+            "CH1-P016"
+          ]
+        },
+        {
+          "question_id": "CH1-Q024",
+          "question": "Quelle loi burkinabè précise encadre la protection des données personnelles ?",
+          "meilleur_score": 0.1893,
+          "passages_retrouves": [
+            "CH1-P021",
+            "CH2-P015",
+            "CH2-P016",
+            "CH1-P019",
+            "CH1-P009"
+          ]
+        }
+      ]
+    },
+    "tfidf_bigram_sublinear": {
+      "metrics": {
+        "nombre_total_questions": 50,
+        "nombre_questions_repondables": 48,
+        "nombre_questions_non_repondables": 2,
+        "Recall@1": 0.8958333333333334,
+        "Recall@3": 0.9583333333333334,
+        "Recall@5": 0.9791666666666666,
+        "MRR@5": 0.9288194444444445,
+        "latence_mediane_ms": 4.401949932798743
+      },
+      "errors": [
+        {
+          "question_id": "CH1-Q008",
+          "question": "Quelles sont les trois tâches NLP présentées dans le tableau et quelle sortie produit chacune ?",
+          "passages_attendus": [
+            "CH1-P004"
+          ],
+          "passages_retrouves": [
+            "CH1-P012",
+            "CH2-P017",
+            "CH2-P005",
+            "CH2-P012",
+            "CH1-P024"
+          ],
+          "scores": [
+            0.0668,
+            0.0641,
+            0.0617,
+            0.0587,
+            0.055
+          ]
+        }
+      ],
+      "all_errors_count": 1,
+      "non_answerable": [
+        {
+          "question_id": "CH1-Q018",
+          "question": "Quel montant de financement a été supprimé à la suite du rapport ALPAC ?",
+          "meilleur_score": 0.083,
+          "passages_retrouves": [
+            "CH1-P013",
+            "CH2-P015",
+            "CH2-P022",
+            "CH1-P015",
+            "CH2-P010"
+          ]
+        },
+        {
+          "question_id": "CH1-Q024",
+          "question": "Quelle loi burkinabè précise encadre la protection des données personnelles ?",
+          "meilleur_score": 0.1847,
+          "passages_retrouves": [
+            "CH1-P021",
+            "CH2-P015",
+            "CH2-P016",
+            "CH1-P019",
+            "CH1-P024"
+          ]
+        }
+      ]
+    }
+  }
+}
